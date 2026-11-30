@@ -48,6 +48,8 @@
 
 接着读 [字符级语音识别](../../topics/04-language/notes/character-ctc-speech.md)。保持字母得分不动，先改变中间一帧的空格概率，再检查末尾字母收到的词级损失梯度。
 
+再读 [Deep Speech 2](../../topics/04-language/notes/deep-speech-2.md)。对同一段语音按不同块长输入，找出第一帧可以交付的时刻，以及哪些状态需要跨块保留。
+
 ## 翻译的输入输出单位
 
 读 [子词与稀有词翻译](../../topics/04-language/notes/subword-nmt.md)，对同一未见词改变合并预算，比较注意力需要读取的位置数，再核查解码器能否查到每个输出片段。

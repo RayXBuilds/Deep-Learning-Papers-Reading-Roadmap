@@ -111,3 +111,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [期望词错率实测](ctc-word-risk.json)记录三种词边界概率下，末帧字符的似然与词错率梯度。[推导与验收条件](../../topics/04-language/notes/character-ctc-speech.md)
 
 [BPE 合并实测](subword-merges.json)记录固定训练词频、四组预算及留出词切分。[协议与边界](../../topics/04-language/notes/subword-nmt.md)
+
+[前瞻卷积实测](lookahead-convolution.json)记录三种块长的输出时刻和块边界误差。[输入与阈值](../../topics/04-language/notes/deep-speech-2.md)

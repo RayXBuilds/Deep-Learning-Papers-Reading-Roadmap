@@ -162,3 +162,5 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [ICML 2014 字符转写](../topics/04-language/notes/character-ctc-speech.md) 延续 TIMIT 的 CTC 对齐方法，将监督从音素串改为文字。用空格切词后，训练还能对路径折叠后的整句计算编辑代价。
 
 [Bahdanau Attention](../topics/04-language/notes/bahdanau-attention.md) 提供源端位置的读取方式，[子词翻译](../topics/04-language/notes/subword-nmt.md) 改变位置所代表的单位。两种组件可以同时使用；输出端还要具备拼写译词所需的片段。
+
+[Deep Speech 2](../topics/04-language/notes/deep-speech-2.md) 延续了字符级 CTC。编码器从双向递归改为单向递归加有限前瞻后，可以在句中交付声学分数；输出文字何时稳定还取决于解码。

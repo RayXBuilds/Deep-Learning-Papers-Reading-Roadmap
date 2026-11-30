@@ -221,3 +221,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 稀有词的 BPE 切分
 
 运行 `python3 experiments/subword_merges.py`。在训练词表上学习合并，再比较留出词的长度与片段覆盖。[精读与验收](../topics/04-language/notes/subword-nmt.md) · [CPU 实测](results/subword-merges.json)
+
+## Deep Speech 2 的前瞻卷积
+
+运行 `python3 experiments/lookahead_convolution.py`。分块送入固定隐藏状态，对照跨块缓存、每块补零与整句计算。[精读与验收](../topics/04-language/notes/deep-speech-2.md) · [CPU 实测](results/lookahead-convolution.json)
