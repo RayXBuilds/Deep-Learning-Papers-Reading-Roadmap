@@ -11,6 +11,7 @@ word2vec → Seq2Seq → Attention → Transformer；再比较 ELMo、GPT、BERT
 - [word2vec：预测方向怎样决定一个词收到的监督？](notes/word2vec.md)
 - [Seq2Seq：读完整句之后，译文如何逐词生成？](notes/seq2seq.md)
 - [Bahdanau Attention：每一步解码，应该重新读取哪里？](notes/bahdanau-attention.md)
+- [稀有词翻译：从字符合并出子词](notes/subword-nmt.md) 追踪注意力读写的序列单位。
 - [Transformer：Q、K、V 与信息可见性](notes/transformer.md)
 - [ELMo · 同一个词怎样获得随句子变化的表示？](notes/elmo.md)
 - [GPT-1 · 只读左侧的模型怎样完成句对分类？](notes/gpt-1.md)
@@ -59,6 +60,6 @@ word2vec → Seq2Seq → Attention → Transformer；再比较 ELMo、GPT、BERT
 
 ## 状态与下一步
 
-语音分支已补 2013 年 TIMIT 音素识别与 2014 年 WSJ 字符转写。Deep Speech 2、稀有词与字符级翻译等馆藏仍待精读。
+语音分支已补 2013 年 TIMIT 音素识别与 2014 年 WSJ 字符转写。翻译分支已补子词 BPE。Deep Speech 2 与字符级翻译等馆藏仍待精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

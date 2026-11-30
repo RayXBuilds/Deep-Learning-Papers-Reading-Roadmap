@@ -109,3 +109,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [CTC 对齐实测](ctc-alignment.json)记录空串、单个及重复音素的路径概率与贪心输出。[输入与边界](../../topics/04-language/notes/deep-rnn-speech.md)
 
 [期望词错率实测](ctc-word-risk.json)记录三种词边界概率下，末帧字符的似然与词错率梯度。[推导与验收条件](../../topics/04-language/notes/character-ctc-speech.md)
+
+[BPE 合并实测](subword-merges.json)记录固定训练词频、四组预算及留出词切分。[协议与边界](../../topics/04-language/notes/subword-nmt.md)

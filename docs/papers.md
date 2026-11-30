@@ -17,6 +17,7 @@
 | Dropout / 2014，JMLR | 哪些输出可以用期望缩放？ | [原文](https://jmlr.org/papers/v15/srivastava14a.html) | [精读初版](../topics/02-training/notes/dropout.md)，掩码枚举已验证 |
 | VGG / 2014，ICLR 2015 | 小核如何组合空间证据？ | [原文](https://arxiv.org/abs/1409.1556) | [精读初版](../topics/03-vision/notes/vgg.md)，脉冲响应已验证 |
 | GoogLeNet / 2014，CVPR 2015 | 通道投影怎样控制多尺度分支成本？ | [原文](https://arxiv.org/abs/1409.4842) | [精读初版](../topics/03-vision/notes/googlenet.md)，专项实验未运行 |
+| 子词与稀有词翻译 / 2015，ACL 2016 | 学到的合并规则如何切分新词？ | [会议原文](https://aclanthology.org/P16-1162/) | [精读](../topics/04-language/notes/subword-nmt.md)，BPE 与训练词表覆盖已验证 |
 | 字符级端到端语音识别 / 2014，ICML | 何时正确字符的概率上升却使期望词错率变差？ | [会议原文](https://proceedings.mlr.press/v32/graves14.pdf) | [精读](../topics/04-language/notes/character-ctc-speech.md)，词错率梯度已验证 |
 | 深层循环网络语音识别 / 2013，ICASSP | 无逐帧标签如何计算音素串概率？ | [原文](https://arxiv.org/abs/1303.5778) | [精读](../topics/04-language/notes/deep-rnn-speech.md)，CTC 路径求和已验证 |
 | Policy Distillation / 2015，ICLR 2016 | 更常选中教师动作时，回报会怎样？ | [原文](https://arxiv.org/abs/1511.06295) | [精读](../topics/10-transfer/notes/policy-distillation.md)，单步决策对照已验证 |
@@ -72,4 +73,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-11-28；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-11-30；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

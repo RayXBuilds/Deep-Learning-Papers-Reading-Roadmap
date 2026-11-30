@@ -217,3 +217,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 字符 CTC 的期望词错率
 
 运行 `python3 experiments/ctc_word_risk.py`。固定末帧的字符概率，改变中间帧的空格概率，对照参考串似然与词级编辑损失的梯度。[输入与阈值](../topics/04-language/notes/character-ctc-speech.md) · [实测](results/ctc-word-risk.json)
+
+## 稀有词的 BPE 切分
+
+运行 `python3 experiments/subword_merges.py`。在训练词表上学习合并，再比较留出词的长度与片段覆盖。[精读与验收](../topics/04-language/notes/subword-nmt.md) · [CPU 实测](results/subword-merges.json)

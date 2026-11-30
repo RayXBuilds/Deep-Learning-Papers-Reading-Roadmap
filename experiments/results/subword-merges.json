@@ -1,0 +1,151 @@
+{
+  "train": {
+    "sun": 9,
+    "fish": 8,
+    "sunset": 7,
+    "catfish": 6
+  },
+  "held_out": "sunfish",
+  "runs": [
+    {
+      "budget": 0,
+      "rules": [],
+      "pieces": [
+        "s",
+        "u",
+        "n",
+        "f",
+        "i",
+        "s",
+        "h",
+        "</w>"
+      ],
+      "absent_from_segmented_train": []
+    },
+    {
+      "budget": 2,
+      "rules": [
+        [
+          "s",
+          "u"
+        ],
+        [
+          "su",
+          "n"
+        ]
+      ],
+      "pieces": [
+        "sun",
+        "f",
+        "i",
+        "s",
+        "h",
+        "</w>"
+      ],
+      "absent_from_segmented_train": []
+    },
+    {
+      "budget": 6,
+      "rules": [
+        [
+          "s",
+          "u"
+        ],
+        [
+          "su",
+          "n"
+        ],
+        [
+          "f",
+          "i"
+        ],
+        [
+          "fi",
+          "s"
+        ],
+        [
+          "fis",
+          "h"
+        ],
+        [
+          "fish",
+          "</w>"
+        ]
+      ],
+      "pieces": [
+        "sun",
+        "fish</w>"
+      ],
+      "absent_from_segmented_train": []
+    },
+    {
+      "budget": 32,
+      "rules": [
+        [
+          "s",
+          "u"
+        ],
+        [
+          "su",
+          "n"
+        ],
+        [
+          "f",
+          "i"
+        ],
+        [
+          "fi",
+          "s"
+        ],
+        [
+          "fis",
+          "h"
+        ],
+        [
+          "fish",
+          "</w>"
+        ],
+        [
+          "sun",
+          "</w>"
+        ],
+        [
+          "e",
+          "t"
+        ],
+        [
+          "et",
+          "</w>"
+        ],
+        [
+          "s",
+          "et</w>"
+        ],
+        [
+          "sun",
+          "set</w>"
+        ],
+        [
+          "a",
+          "t"
+        ],
+        [
+          "at",
+          "fish</w>"
+        ],
+        [
+          "c",
+          "atfish</w>"
+        ]
+      ],
+      "pieces": [
+        "sun",
+        "fish</w>"
+      ],
+      "absent_from_segmented_train": [
+        "sun"
+      ]
+    }
+  ],
+  "sha256": "c5412aae0a58fe62610e626b89e9ad9e52d5c20787cb70c80c2dc1e998712e73"
+}
