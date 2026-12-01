@@ -30,6 +30,8 @@
 
 读 [Pointer Networks](../../topics/08-memory/notes/pointer-networks.md) 第 2.3 节对应的推导。先算一组分数的 softmax，再分别求加权上下文和指定行号的交叉熵，比较哪一步需要知道目标行号。
 
+接着读[端到端记忆网络](../../topics/08-memory/notes/end-to-end-memory-networks.md)，固定两个键，计算第一跳读出的值如何改变第二跳的相对权重。
+
 ## 参数固定时怎样指定任务
 
 读 [GPT-3](../../topics/04-language/notes/gpt-3.md) 表 3.2–3.3，固定模型对比示例数，再固定提示协议比较模型规模。与 [LoRA](../../topics/10-transfer/notes/lora.md) 对照，标出任务信息分别进入上下文还是参数更新。

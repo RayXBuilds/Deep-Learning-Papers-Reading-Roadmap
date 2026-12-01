@@ -25,6 +25,7 @@
 | Knowledge Distillation / 2014 workshop，2015 预印本 | 同一首选类如何产生不同训练信号？ | [原文](https://arxiv.org/abs/1503.02531) | [精读](../topics/10-transfer/notes/knowledge-distillation.md)，温度梯度与高温极限已验证 |
 | Dueling Networks / 2015，ICML 2016 | 单个动作的监督如何改变其他估值？ | [会议原文](https://proceedings.mlr.press/v48/wangf16.pdf) | [精读](../topics/09-rl-robotics/notes/dueling-networks.md)，跨动作更新与反例已验证 |
 | C-COT / 2016，ECCV | 如何在不同网格上定位同一目标？ | [原文](https://arxiv.org/abs/1608.03773) | [精读](../topics/11-tracking/notes/c-cot.md)，频域峰值细化已验证 |
+| End-To-End Memory Networks / 2015，NIPS | 读出的线索如何改变下一跳？ | [原文](https://arxiv.org/abs/1503.08895) | [精读](../topics/08-memory/notes/end-to-end-memory-networks.md)，两跳寻址已验证 |
 | Pointer Networks / 2015，NIPS | 如何让输出类别随输入点数改变？ | [原文](https://arxiv.org/abs/1506.03134) | [精读](../topics/08-memory/notes/pointer-networks.md)，位置概率与损失已验证 |
 | Seq2Seq / 2014，NIPS | 固定摘要与源句反转改变哪些依赖？ | [原文](https://arxiv.org/abs/1409.3215) | [精读初版](../topics/04-language/notes/seq2seq.md)，专项实验未运行 |
 | U-Net / 2015，MICCAI 2015 | 跳接裁剪与相邻细胞边界 | [原文](https://arxiv.org/abs/1505.04597) | [精读初版](../topics/06-detection-segmentation/notes/u-net.md)，分割实验未运行 |
@@ -74,4 +75,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-11-30；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-01；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

@@ -225,3 +225,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## Deep Speech 2 的前瞻卷积
 
 运行 `python3 experiments/lookahead_convolution.py`。分块送入固定隐藏状态，对照跨块缓存、每块补零与整句计算。[精读与验收](../topics/04-language/notes/deep-speech-2.md) · [CPU 实测](results/lookahead-convolution.json)
+
+## 端到端记忆网络的两跳读取
+
+运行 `python3 experiments/memory_hops.py`。改变第一跳读出的线索强度，用解析赔率检查第二跳何时转向另一槽。[输入与推导](../topics/08-memory/notes/end-to-end-memory-networks.md) · [实测](results/memory-hops.json)
