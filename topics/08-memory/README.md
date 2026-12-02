@@ -10,6 +10,8 @@
 
 接着读[端到端记忆网络](notes/end-to-end-memory-networks.md)，追踪第一次读取怎样改变下一次查找。
 
+再读[神经图灵机](notes/neural-turing-machines.md)，检查同样的地址权重用于写入时会怎样改变邻槽。
+
 ## 原始资料
 
 以下按历史文件名列出全部资料，文件字节保持不变。文件名可能缩写，不能据此推定版本或精读状态；同主题新笔记在上方，逐篇书目校订仍需核对原文。
@@ -22,6 +24,6 @@
 
 ## 状态与下一步
 
-已有 2 篇精读。原始 Memory Networks 和两篇图灵机资料仍待补读，后续可对照只读取输入位置与写入记忆槽的差别。
+已有 3 篇精读。原始 Memory Networks 和 Reinforcement Learning Neural Turing Machines 仍待补读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

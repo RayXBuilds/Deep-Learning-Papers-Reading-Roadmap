@@ -32,6 +32,8 @@
 
 接着读[端到端记忆网络](../../topics/08-memory/notes/end-to-end-memory-networks.md)，固定两个键，计算第一跳读出的值如何改变第二跳的相对权重。
 
+对照[神经图灵机](../../topics/08-memory/notes/neural-turing-machines.md)，把地址用于写入，分别记录目标行与邻槽在多次写入后的数值。
+
 ## 参数固定时怎样指定任务
 
 读 [GPT-3](../../topics/04-language/notes/gpt-3.md) 表 3.2–3.3，固定模型对比示例数，再固定提示协议比较模型规模。与 [LoRA](../../topics/10-transfer/notes/lora.md) 对照，标出任务信息分别进入上下文还是参数更新。

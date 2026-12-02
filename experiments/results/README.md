@@ -115,3 +115,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [前瞻卷积实测](lookahead-convolution.json)记录三种块长的输出时刻和块边界误差。[输入与阈值](../../topics/04-language/notes/deep-speech-2.md)
 
 [两跳记忆读取实测](memory-hops.json)记录四组值向量、更新后的查询和两跳概率。[实验协议](../../topics/08-memory/notes/end-to-end-memory-networks.md)
+
+[软写入实测](ntm-write.json)记录两种地址分配与三个检查点的记忆矩阵。[输入与边界](../../topics/08-memory/notes/neural-turing-machines.md)

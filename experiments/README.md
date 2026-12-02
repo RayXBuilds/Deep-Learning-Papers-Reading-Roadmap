@@ -229,3 +229,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 端到端记忆网络的两跳读取
 
 运行 `python3 experiments/memory_hops.py`。改变第一跳读出的线索强度，用解析赔率检查第二跳何时转向另一槽。[输入与推导](../topics/08-memory/notes/end-to-end-memory-networks.md) · [实测](results/memory-hops.json)
+
+## 神经图灵机的软写入
+
+运行 `python3 experiments/ntm_write.py`。反复向同一地址擦除并新增，测量目标误差和邻槽偏移。[精读与验收](../topics/08-memory/notes/neural-turing-machines.md) · [实测](results/ntm-write.json)
