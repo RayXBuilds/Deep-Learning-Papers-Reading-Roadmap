@@ -233,3 +233,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 神经图灵机的软写入
 
 运行 `python3 experiments/ntm_write.py`。反复向同一地址擦除并新增，测量目标误差和邻槽偏移。[精读与验收](../topics/08-memory/notes/neural-turing-machines.md) · [实测](results/ntm-write.json)
+
+## 少样本分类中的标签概率
+
+运行 `python3 experiments/matching_labels.py`。在两类各两个支持样本上比较最近邻与按类汇总的预测。[输入与阈值](../topics/10-transfer/notes/matching-networks.md) · [实测](results/matching-labels.json)

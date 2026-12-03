@@ -45,3 +45,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 ## 从训练分类器到训练小模型
 
 读完 Dropout 后读 [知识蒸馏](../../topics/10-transfer/notes/knowledge-distillation.md)。固定首选类别并交换其他两个类别的教师分数，比较用硬标签和软目标训练时学生收到的梯度。
+
+## 用支持集识别新类别
+
+读 [Matching Networks](../../topics/10-transfer/notes/matching-networks.md)，比较每类一个和每类多个支持样本时，最近图片与最大概率类别的关系。
