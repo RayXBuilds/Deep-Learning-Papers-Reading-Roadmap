@@ -170,3 +170,5 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [神经图灵机](../topics/08-memory/notes/neural-turing-machines.md)与[端到端记忆网络](../topics/08-memory/notes/end-to-end-memory-networks.md)都能用加权和读槽。前者还可以修改存储值，后者在多跳问答中把读到的内容加进下一次查询。
 
 [Pointer Networks](../topics/08-memory/notes/pointer-networks.md) 将权重用于预测位置。[Matching Networks](../topics/10-transfer/notes/matching-networks.md) 将同标签位置的权重相加，得到少样本任务的类别概率。
+
+[策略蒸馏](../topics/10-transfer/notes/policy-distillation.md)通过教师的动作偏好传递信息；[渐进式神经网络](../topics/10-transfer/notes/progressive-networks.md)在新任务的前向计算中复用旧列激活。两者对推理时是否需要原网络有不同要求。

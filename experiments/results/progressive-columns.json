@@ -1,0 +1,73 @@
+{
+  "inputs": [
+    [
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "runs": {
+    "add": [
+      {
+        "lateral": false,
+        "weights": [
+          1.0
+        ],
+        "new_mse": [
+          2.0,
+          1.0
+        ],
+        "old_max_drift": 0
+      },
+      {
+        "lateral": true,
+        "weights": [
+          1.0,
+          1.0
+        ],
+        "new_mse": [
+          2.0,
+          0.0
+        ],
+        "old_max_drift": 0
+      }
+    ],
+    "interaction": [
+      {
+        "lateral": false,
+        "weights": [
+          1.0
+        ],
+        "new_mse": [
+          2.0,
+          1.0
+        ],
+        "old_max_drift": 0
+      },
+      {
+        "lateral": true,
+        "weights": [
+          1.0,
+          0.0
+        ],
+        "new_mse": [
+          2.0,
+          1.0
+        ],
+        "old_max_drift": 0
+      }
+    ]
+  },
+  "source_sha256": "a7cd7c57041db446101d7041c070bf2df251d530b72880aaf29a43abc03da4db"
+}

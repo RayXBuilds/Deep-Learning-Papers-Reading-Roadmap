@@ -21,6 +21,7 @@
 | Deep Speech 2 / 2015，ICML 2016 | 逐帧计算何时能与整句计算一致？ | [会议原文](https://proceedings.mlr.press/v48/amodei16.pdf) | [精读](../topics/04-language/notes/deep-speech-2.md)，前瞻卷积已验证 |
 | 字符级端到端语音识别 / 2014，ICML | 何时正确字符的概率上升却使期望词错率变差？ | [会议原文](https://proceedings.mlr.press/v32/graves14.pdf) | [精读](../topics/04-language/notes/character-ctc-speech.md)，词错率梯度已验证 |
 | 深层循环网络语音识别 / 2013，ICASSP | 无逐帧标签如何计算音素串概率？ | [原文](https://arxiv.org/abs/1303.5778) | [精读](../topics/04-language/notes/deep-rnn-speech.md)，CTC 路径求和已验证 |
+| Progressive Neural Networks / 2016，预印本 | 冻结旧列何时有助于新任务？ | [原文](https://arxiv.org/abs/1606.04671) | [精读](../topics/10-transfer/notes/progressive-networks.md)，横向连接的线性对照已验证 |
 | Matching Networks / 2016，NIPS | 最近邻与类别预测何时不同？ | [原文](https://arxiv.org/abs/1606.04080) | [精读](../topics/10-transfer/notes/matching-networks.md)，标签概率汇总已验证 |
 | Policy Distillation / 2015，ICLR 2016 | 更常选中教师动作时，回报会怎样？ | [原文](https://arxiv.org/abs/1511.06295) | [精读](../topics/10-transfer/notes/policy-distillation.md)，单步决策对照已验证 |
 | Knowledge Distillation / 2014 workshop，2015 预印本 | 同一首选类如何产生不同训练信号？ | [原文](https://arxiv.org/abs/1503.02531) | [精读](../topics/10-transfer/notes/knowledge-distillation.md)，温度梯度与高温极限已验证 |
@@ -77,4 +78,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-03；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-04；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

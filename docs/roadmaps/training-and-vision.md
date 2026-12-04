@@ -49,3 +49,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 ## 用支持集识别新类别
 
 读 [Matching Networks](../../topics/10-transfer/notes/matching-networks.md)，比较每类一个和每类多个支持样本时，最近图片与最大概率类别的关系。
+
+## 换任务后如何保留旧特征
+
+读[渐进式神经网络](../../topics/10-transfer/notes/progressive-networks.md)，分别记录旧列输出与新任务误差，再对照只冻结权重和额外接入旧激活的效果。

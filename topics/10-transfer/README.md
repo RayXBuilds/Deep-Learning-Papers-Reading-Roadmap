@@ -9,6 +9,7 @@
 - [知识蒸馏：同一首选类别能给出哪些不同的梯度？](notes/knowledge-distillation.md) 先看教师如何构造目标。
 - [Policy Distillation：从动作估值到学生策略](notes/policy-distillation.md) 比较三种教师目标，再沿 LoRA / QLoRA 分支看哪些参数参与更新。
 - [Matching Networks：最近样本与类别预测](notes/matching-networks.md) 从支持集读取标签，理解新类别怎样进入分类器。
+- [渐进式神经网络：保留旧策略与复用旧特征](notes/progressive-networks.md) 对照冻结旧列和开放横向连接各自改变什么。
 - [LoRA：少训练哪些参数，梯度又怎样流动？](notes/lora.md)
 - [QLoRA：冻结的四位权重怎样传回梯度？](notes/qlora.md)
 
@@ -27,6 +28,6 @@
 
 ## 状态与下一步
 
-已补知识蒸馏与策略蒸馏的目标对照。少样本分支已补 Matching Networks 的标签读出，持续学习资料仍待精读。
+已补知识蒸馏与策略蒸馏的目标对照。少样本分支已补 Matching Networks 的标签读出，持续学习分支已补渐进式神经网络，终身学习系统综述仍待补读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

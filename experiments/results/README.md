@@ -119,3 +119,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [软写入实测](ntm-write.json)记录两种地址分配与三个检查点的记忆矩阵。[输入与边界](../../topics/08-memory/notes/neural-turing-machines.md)
 
 [少样本标签概率实测](matching-labels.json)记录三组单位向量、余弦和预测类别。[推导与边界](../../topics/10-transfer/notes/matching-networks.md)
+
+[渐进网络实测](progressive-columns.json)记录固定四点输入、单步权重、目标误差和旧列输出变化。[实验协议](../../topics/10-transfer/notes/progressive-networks.md)

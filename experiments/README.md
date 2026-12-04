@@ -237,3 +237,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 少样本分类中的标签概率
 
 运行 `python3 experiments/matching_labels.py`。在两类各两个支持样本上比较最近邻与按类汇总的预测。[输入与阈值](../topics/10-transfer/notes/matching-networks.md) · [实测](results/matching-labels.json)
+
+## 冻结旧列与横向连接
+
+运行 `python3 experiments/progressive_columns.py`。在两个回归目标上比较开放横向特征前后的误差。[推导与条件](../topics/10-transfer/notes/progressive-networks.md) · [CPU 实测](results/progressive-columns.json)
