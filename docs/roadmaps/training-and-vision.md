@@ -40,7 +40,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 
 ## 从图像检测到视频跟踪
 
-读完 FPN，再读 [C-COT](../../topics/11-tracking/notes/c-cot.md)。用五点与九点网格画出同一搜索区域，在格点上找峰，再细化到格点之间。比较两种方案分别在哪一步融合多层信息。
+读完 FPN，再读 [C-COT](../../topics/11-tracking/notes/c-cot.md)。用五点与九点网格画出同一搜索区域，在格点上找峰，再细化到格点之间。比较两种方案分别在哪一步融合多层信息。接着用 [FCNT](../../topics/11-tracking/notes/fcnt.md) 的六格热图计算框外与框内响应之比，判断何时切换定位分支。
 
 ## 从训练分类器到训练小模型
 

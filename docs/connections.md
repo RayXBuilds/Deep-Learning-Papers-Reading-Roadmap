@@ -172,3 +172,5 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [Pointer Networks](../topics/08-memory/notes/pointer-networks.md) 将权重用于预测位置。[Matching Networks](../topics/10-transfer/notes/matching-networks.md) 将同标签位置的权重相加，得到少样本任务的类别概率。
 
 [策略蒸馏](../topics/10-transfer/notes/policy-distillation.md)通过教师的动作偏好传递信息；[渐进式神经网络](../topics/10-transfer/notes/progressive-networks.md)在新任务的前向计算中复用旧列激活。两者对推理时是否需要原网络有不同要求。
+
+[C-COT](../topics/11-tracking/notes/c-cot.md) 把通道响应合成一个连续评分函数。[FCNT](../topics/11-tracking/notes/fcnt.md) 保留两张定位热图，依据第一张热图上的框外响应决定使用哪个分支。

@@ -1,0 +1,97 @@
+{
+  "regions": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "runs": [
+    {
+      "case": "isolated",
+      "G": [
+        6,
+        4,
+        1,
+        0,
+        0,
+        0
+      ],
+      "S": [
+        2,
+        2,
+        4,
+        3,
+        0,
+        0
+      ],
+      "truth": 0,
+      "general": 0,
+      "specific": 2,
+      "outside_inside": 0.1,
+      "branch": "G",
+      "chosen": 0,
+      "position_error": 0
+    },
+    {
+      "case": "competing_peak",
+      "G": [
+        5,
+        4,
+        6,
+        4,
+        0,
+        0
+      ],
+      "S": [
+        5,
+        4,
+        1,
+        1,
+        0,
+        0
+      ],
+      "truth": 0,
+      "general": 2,
+      "specific": 0,
+      "outside_inside": 0.9,
+      "branch": "S",
+      "chosen": 0,
+      "position_error": 0
+    },
+    {
+      "case": "diffuse_at_threshold",
+      "G": [
+        6,
+        4,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "S": [
+        2,
+        2,
+        4,
+        3,
+        0,
+        0
+      ],
+      "truth": 0,
+      "general": 0,
+      "specific": 2,
+      "outside_inside": 0.2,
+      "branch": "S",
+      "chosen": 2,
+      "position_error": 2
+    }
+  ],
+  "source_sha256": "727b7c729e1ffa56265a20f05abceb4d114c42f7e68a77d9054c808509cd3d1f"
+}

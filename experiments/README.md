@@ -241,3 +241,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 冻结旧列与横向连接
 
 运行 `python3 experiments/progressive_columns.py`。在两个回归目标上比较开放横向特征前后的误差。[推导与条件](../topics/10-transfer/notes/progressive-networks.md) · [CPU 实测](results/progressive-columns.json)
+
+## FCNT 的干扰物判定
+
+运行 `python3 experiments/fcnt_switch.py`。保持候选框固定，检查响应集中与背景累积时的定位误差。[推导与协议](../topics/11-tracking/notes/fcnt.md) · [实测](results/fcnt-switch.json)
