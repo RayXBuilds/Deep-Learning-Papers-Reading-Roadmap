@@ -123,3 +123,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [渐进网络实测](progressive-columns.json)记录固定四点输入、单步权重、目标误差和旧列输出变化。[实验协议](../../topics/10-transfer/notes/progressive-networks.md)
 
 [跟踪分支切换实测](fcnt-switch.json)记录三种热图、分支和框位置误差。[输入与边界](../../topics/11-tracking/notes/fcnt.md)
+
+[线性去噪实测](dlt-denoising.json)记录两档信号的最优增益、均方误差及符号正确数。[输入与推导](../../topics/11-tracking/notes/dlt.md)

@@ -1,0 +1,57 @@
+{
+  "runs": [
+    {
+      "amplitude": 1.0,
+      "noise_amplitude": 0.5,
+      "gain": 0.8,
+      "identity_mse": 0.25,
+      "denoising_mse": 0.2,
+      "correct_sign_count": 4,
+      "pairs": [
+        [
+          -1.0,
+          -1.5
+        ],
+        [
+          -1.0,
+          -0.5
+        ],
+        [
+          1.0,
+          0.5
+        ],
+        [
+          1.0,
+          1.5
+        ]
+      ]
+    },
+    {
+      "amplitude": 0.25,
+      "noise_amplitude": 0.5,
+      "gain": 0.2,
+      "identity_mse": 0.25,
+      "denoising_mse": 0.05,
+      "correct_sign_count": 2,
+      "pairs": [
+        [
+          -0.25,
+          -0.75
+        ],
+        [
+          -0.25,
+          0.25
+        ],
+        [
+          0.25,
+          -0.25
+        ],
+        [
+          0.25,
+          0.75
+        ]
+      ]
+    }
+  ],
+  "source_sha256": "8530d7e1a0a58cf9afa047532652313647b8bec23e29ab78eebdb80a476217ad"
+}

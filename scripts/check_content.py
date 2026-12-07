@@ -44,6 +44,7 @@ def main():
     if not notes:
         errors.append('No reading notes found in topics/*/notes/')
     published_sources = {
+        'dlt.md': 'https://proceedings.neurips.cc/paper_files/paper/2013/file/dc6a6489640ca02b0d42dabeb8e46bb7-Paper.pdf',
         'fcnt.md': 'https://openaccess.thecvf.com/content_iccv_2015/papers/Wang_Visual_Tracking_With_ICCV_2015_paper.pdf',
         'character-ctc-speech.md': 'https://proceedings.mlr.press/v32/graves14.pdf',
         'gpt-1.md': 'https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf',

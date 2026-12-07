@@ -245,3 +245,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## FCNT 的干扰物判定
 
 运行 `python3 experiments/fcnt_switch.py`。保持候选框固定，检查响应集中与背景累积时的定位误差。[推导与协议](../topics/11-tracking/notes/fcnt.md) · [实测](results/fcnt-switch.json)
+
+## DLT 的去噪预训练目标
+
+运行 `python3 experiments/dlt_denoising.py`。枚举两档信号与等幅噪声，比较重建误差和符号判断。[实验协议](../topics/11-tracking/notes/dlt.md) · [实测](results/dlt-denoising.json)
