@@ -22,4 +22,9 @@ class DenoisingTests(unittest.TestCase):
 
     def test_saved_result(self):
         path = Path(__file__).parent / "results/dlt-denoising.json"
-        self.assertEqual(json.loads(path.read_text()), json.loads(json.dumps(measure())))
+        saved = json.loads(path.read_text())
+        actual = json.loads(json.dumps(measure()))
+        for recorded, measured in zip(saved["runs"], actual["runs"], strict=True):
+            self.assertAlmostEqual(recorded.pop("denoising_mse"),
+                                   measured.pop("denoising_mse"), delta=1e-12)
+        self.assertEqual(saved, actual)
