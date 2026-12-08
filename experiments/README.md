@@ -249,3 +249,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## DLT 的去噪预训练目标
 
 运行 `python3 experiments/dlt_denoising.py`。枚举两档信号与等幅噪声，比较重建误差和符号判断。[实验协议](../topics/11-tracking/notes/dlt.md) · [实测](results/dlt-denoising.json)
+
+## Atari 奖励裁剪与动作排序
+
+运行 `python3 experiments/atari_reward_clipping.py`，对照即时随机高分和延迟确定得分的原始与裁剪回报。[推导与验收](../topics/09-rl-robotics/notes/playing-atari.md) · [实测](results/atari-reward-clipping.json)

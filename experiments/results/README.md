@@ -125,3 +125,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [跟踪分支切换实测](fcnt-switch.json)记录三种热图、分支和框位置误差。[输入与边界](../../topics/11-tracking/notes/fcnt.md)
 
 [线性去噪实测](dlt-denoising.json)记录两档信号的最优增益、均方误差及符号正确数。[输入与推导](../../topics/11-tracking/notes/dlt.md)
+
+[奖励裁剪实测](atari-reward-clipping.json)记录四档中奖概率下两种奖励定义的最优动作。[输入与边界](../../topics/09-rl-robotics/notes/playing-atari.md)

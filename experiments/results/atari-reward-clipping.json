@@ -1,0 +1,76 @@
+{
+  "discount": 0.75,
+  "win_reward": 4,
+  "runs": [
+    {
+      "wins_of_eight": 1,
+      "raw": {
+        "lottery": 0.5,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "delayed"
+        ]
+      },
+      "clipped": {
+        "lottery": 0.125,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "delayed"
+        ]
+      }
+    },
+    {
+      "wins_of_eight": 2,
+      "raw": {
+        "lottery": 1.0,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "lottery"
+        ]
+      },
+      "clipped": {
+        "lottery": 0.25,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "delayed"
+        ]
+      }
+    },
+    {
+      "wins_of_eight": 6,
+      "raw": {
+        "lottery": 3.0,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "lottery"
+        ]
+      },
+      "clipped": {
+        "lottery": 0.75,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "lottery",
+          "delayed"
+        ]
+      }
+    },
+    {
+      "wins_of_eight": 7,
+      "raw": {
+        "lottery": 3.5,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "lottery"
+        ]
+      },
+      "clipped": {
+        "lottery": 0.875,
+        "delayed": 0.75,
+        "greedy_actions": [
+          "lottery"
+        ]
+      }
+    }
+  ],
+  "source_sha256": "a6c8ad5158c73f23132ca8c90adf77c7ef451f2d52cc1b48ee7ecd06916f3b13"
+}

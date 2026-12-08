@@ -176,3 +176,5 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [C-COT](../topics/11-tracking/notes/c-cot.md) 把通道响应合成一个连续评分函数。[FCNT](../topics/11-tracking/notes/fcnt.md) 保留两张定位热图，依据第一张热图上的框外响应决定使用哪个分支。
 
 [DLT](../topics/11-tracking/notes/dlt.md) 用离线去噪表示给粒子候选打分，低置信度可触发在线更新。[FCNT](../topics/11-tracking/notes/fcnt.md) 用框外与框内响应比选择定位热图。
+
+[Playing Atari](../topics/09-rl-robotics/notes/playing-atari.md) 的奖励裁剪改变 Q 值要拟合的回报。[Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 改变各动作估值的参数共享方式，两种选择可以独立检查。
