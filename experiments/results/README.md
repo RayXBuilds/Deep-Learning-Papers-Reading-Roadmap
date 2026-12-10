@@ -127,3 +127,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [线性去噪实测](dlt-denoising.json)记录两档信号的最优增益、均方误差及符号正确数。[输入与推导](../../topics/11-tracking/notes/dlt.md)
 
 [奖励裁剪实测](atari-reward-clipping.json)记录四档中奖概率下两种奖励定义的最优动作。[输入与边界](../../topics/09-rl-robotics/notes/playing-atari.md)
+
+[目标网络实测](dqn-target.json)记录逐步复制、每三步复制与终止转移的标签和预测。[推导与验收](../../topics/09-rl-robotics/notes/nature-dqn.md)

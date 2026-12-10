@@ -25,6 +25,7 @@
 | Matching Networks / 2016，NIPS | 最近邻与类别预测何时不同？ | [原文](https://arxiv.org/abs/1606.04080) | [精读](../topics/10-transfer/notes/matching-networks.md)，标签概率汇总已验证 |
 | Policy Distillation / 2015，ICLR 2016 | 更常选中教师动作时，回报会怎样？ | [原文](https://arxiv.org/abs/1511.06295) | [精读](../topics/10-transfer/notes/policy-distillation.md)，单步决策对照已验证 |
 | Knowledge Distillation / 2014 workshop，2015 预印本 | 同一首选类如何产生不同训练信号？ | [原文](https://arxiv.org/abs/1503.02531) | [精读](../topics/10-transfer/notes/knowledge-distillation.md)，温度梯度与高温极限已验证 |
+| Nature DQN / 2015，Nature | 同一转移的训练目标何时改变？ | [原文](https://doi.org/10.1038/nature14236) | [精读](../topics/09-rl-robotics/notes/nature-dqn.md)，快照更新周期已验证 |
 | Playing Atari / 2013，NIPS Deep Learning Workshop | 奖励裁剪何时改变最优动作？ | [原文](https://arxiv.org/abs/1312.5602) | [精读](../topics/09-rl-robotics/notes/playing-atari.md)，期望回报排序已验证 |
 | Dueling Networks / 2015，ICML 2016 | 单个动作的监督如何改变其他估值？ | [会议原文](https://proceedings.mlr.press/v48/wangf16.pdf) | [精读](../topics/09-rl-robotics/notes/dueling-networks.md)，跨动作更新与反例已验证 |
 | DLT / 2013，NIPS | 学习还原图像怎样帮助跟踪？ | [会议原文](https://proceedings.neurips.cc/paper_files/paper/2013/file/dc6a6489640ca02b0d42dabeb8e46bb7-Paper.pdf) | [精读](../topics/11-tracking/notes/dlt.md)，线性去噪对照已验证 |
@@ -81,4 +82,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-08；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-10；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

@@ -6,7 +6,7 @@
 
 ## 中文精读与阅读顺序
 
-先读 [Playing Atari](notes/playing-atari.md)，用奖励裁剪的反例理解动作价值，再读 [Dueling Networks](notes/dueling-networks.md)。先手算只更新一个动作后整行估值的变化，再看图 3 的策略评估对照。随后可读迁移专题的 [Policy Distillation](../10-transfer/notes/policy-distillation.md)，将动作价值转成学生的监督目标。
+先读 [Playing Atari](notes/playing-atari.md)，用奖励裁剪的反例理解动作价值，接着读 [Nature DQN](notes/nature-dqn.md)，手算同一转移的标签何时改变，再读 [Dueling Networks](notes/dueling-networks.md)。先手算只更新一个动作后整行估值的变化，再看图 3 的策略评估对照。随后可读迁移专题的 [Policy Distillation](../10-transfer/notes/policy-distillation.md)，将动作价值转成学生的监督目标。
 
 ## 原始资料
 
@@ -32,6 +32,6 @@
 
 ## 状态与下一步
 
-已补 Dueling Networks 的精读与输出头验证。2013 年 Playing Atari 已补奖励裁剪对照。2015 年 Nature DQN、策略优化、连续控制及机器人应用仍待独立精读。
+已补 Dueling Networks 的精读与输出头验证。2013 年 Playing Atari 已补奖励裁剪对照。2015 年 Nature DQN 已补目标网络更新周期对照。策略优化、连续控制及机器人应用仍待独立精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

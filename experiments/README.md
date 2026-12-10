@@ -253,3 +253,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## Atari 奖励裁剪与动作排序
 
 运行 `python3 experiments/atari_reward_clipping.py`，对照即时随机高分和延迟确定得分的原始与裁剪回报。[推导与验收](../topics/09-rl-robotics/notes/playing-atari.md) · [实测](results/atari-reward-clipping.json)
+
+## DQN 目标网络更新周期
+
+运行 `python3 experiments/dqn_target.py`，在相同六次更新中比较标签变化次数与最终估值。[精读与验收](../topics/09-rl-robotics/notes/nature-dqn.md) · [实测](results/dqn-target.json)

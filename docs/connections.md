@@ -178,3 +178,5 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [DLT](../topics/11-tracking/notes/dlt.md) 用离线去噪表示给粒子候选打分，低置信度可触发在线更新。[FCNT](../topics/11-tracking/notes/fcnt.md) 用框外与框内响应比选择定位热图。
 
 [Playing Atari](../topics/09-rl-robotics/notes/playing-atari.md) 的奖励裁剪改变 Q 值要拟合的回报。[Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 改变各动作估值的参数共享方式，两种选择可以独立检查。
+
+[Nature DQN](../topics/09-rl-robotics/notes/nature-dqn.md) 接续 Playing Atari 的回放训练，每隔若干步复制参数以生成自举标签。Dueling Networks 的输出头决定当前动作估值如何共享参数，两项机制可分别替换。
