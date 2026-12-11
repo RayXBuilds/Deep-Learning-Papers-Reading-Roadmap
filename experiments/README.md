@@ -257,3 +257,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## DQN 目标网络更新周期
 
 运行 `python3 experiments/dqn_target.py`，在相同六次更新中比较标签变化次数与最终估值。[精读与验收](../topics/09-rl-robotics/notes/nature-dqn.md) · [实测](results/dqn-target.json)
+
+## R-CNN 候选框的训练标签
+
+运行 `python3 experiments/rcnn_labels.py`，对十个框逐行比较两套标签并检查阈值端点。[推导与验收](../topics/06-detection-segmentation/notes/r-cnn.md) · [实测](results/rcnn-labels.json)

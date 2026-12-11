@@ -107,6 +107,7 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 |---|---|
 | [ResNet](../topics/03-vision/notes/resnet.md) 与 [DenseNet](../topics/03-vision/notes/densenet.md) | 块内传递方式的对照。残差相加保持同宽，稠密拼接让后层卷积按来源通道取值。 |
 | DenseNet 与 [MobileNet v1](../topics/03-vision/notes/mobilenet-v1.md) | 同为分类骨干。前者的瓶颈投影限制后续卷积宽度，后者的逐点卷积混合逐通道滤波的结果。 |
+| [R-CNN](../topics/06-detection-segmentation/notes/r-cnn.md) 与 Faster R-CNN | 问题延续。前者对外部候选逐框提取卷积特征，后者用共享特征生成候选并进行检测。 |
 | [Faster R-CNN](../topics/06-detection-segmentation/notes/faster-rcnn.md) 与 [SSD](../topics/06-detection-segmentation/notes/ssd.md) | 都用相对参考框的回归；RPN 的物体性分数用于选候选，SSD 的类别分数直接参与最终筛选。 |
 | ResNet、Faster R-CNN 与 [FPN](../topics/06-detection-segmentation/notes/fpn.md) | 组件组合。骨干提供 C2–C5；FPN 融合跨层特征；RPN 和区域分类器消费不同尺度。 |
 | [U-Net](../topics/06-detection-segmentation/notes/u-net.md) 与 FPN | 空间细节恢复的对照。前者跨尺度对齐后拼接，再预测像素；后者投影后相加，供多个尺度上的检测头读取。 |

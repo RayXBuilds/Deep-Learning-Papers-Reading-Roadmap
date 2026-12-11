@@ -6,6 +6,7 @@
 
 ## 中文精读与阅读顺序
 
+- [R-CNN：同一候选框的两套训练标签](notes/r-cnn.md)
 - [Faster R-CNN：如何让候选区域与检测器共用一张特征图？](notes/faster-rcnn.md)
 - [SSD：多层预测怎样把候选框与分类合成一次前向传播？](notes/ssd.md)
 - [FPN：同一幅图上，不同大小的目标应该读取哪一层？](notes/fpn.md)
@@ -27,6 +28,6 @@
 
 ## 状态与下一步
 
-R-CNN、YOLO、FCN、DeepLab 等旧资料仍待对应精读。
+R-CNN 已补候选框标签对照。YOLO、FCN、DeepLab 等旧资料仍待对应精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

@@ -1,0 +1,80 @@
+{
+  "source_sha256": "2224752c115d28a67628e2e3cccc51adcba333c7599afad03154e8cf13310438",
+  "ground_truth_size": [
+    10,
+    10
+  ],
+  "seed": null,
+  "rows": [
+    {
+      "width": 1,
+      "annotated": false,
+      "iou": "1/10",
+      "fine_tune": "background",
+      "svm": "negative"
+    },
+    {
+      "width": 2,
+      "annotated": false,
+      "iou": "1/5",
+      "fine_tune": "background",
+      "svm": "negative"
+    },
+    {
+      "width": 3,
+      "annotated": false,
+      "iou": "3/10",
+      "fine_tune": "background",
+      "svm": "ignore"
+    },
+    {
+      "width": 4,
+      "annotated": false,
+      "iou": "2/5",
+      "fine_tune": "background",
+      "svm": "ignore"
+    },
+    {
+      "width": 5,
+      "annotated": false,
+      "iou": "1/2",
+      "fine_tune": "object",
+      "svm": "ignore"
+    },
+    {
+      "width": 6,
+      "annotated": false,
+      "iou": "3/5",
+      "fine_tune": "object",
+      "svm": "ignore"
+    },
+    {
+      "width": 7,
+      "annotated": false,
+      "iou": "7/10",
+      "fine_tune": "object",
+      "svm": "ignore"
+    },
+    {
+      "width": 8,
+      "annotated": false,
+      "iou": "4/5",
+      "fine_tune": "object",
+      "svm": "ignore"
+    },
+    {
+      "width": 9,
+      "annotated": false,
+      "iou": "9/10",
+      "fine_tune": "object",
+      "svm": "ignore"
+    },
+    {
+      "width": 10,
+      "annotated": true,
+      "iou": "1",
+      "fine_tune": "object",
+      "svm": "positive"
+    }
+  ]
+}

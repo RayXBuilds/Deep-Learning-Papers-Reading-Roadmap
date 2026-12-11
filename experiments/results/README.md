@@ -129,3 +129,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [奖励裁剪实测](atari-reward-clipping.json)记录四档中奖概率下两种奖励定义的最优动作。[输入与边界](../../topics/09-rl-robotics/notes/playing-atari.md)
 
 [目标网络实测](dqn-target.json)记录逐步复制、每三步复制与终止转移的标签和预测。[推导与验收](../../topics/09-rl-robotics/notes/nature-dqn.md)
+
+[R-CNN 标签实测](rcnn-labels.json)记录相同几何输入在两个阶段的标签。[输入与边界](../../topics/06-detection-segmentation/notes/r-cnn.md)

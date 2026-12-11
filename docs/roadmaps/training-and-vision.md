@@ -29,7 +29,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 | 任务 | 阅读顺序 | 自查问题 |
 |---|---|---|
 | 分类骨干 | [ResNet](../../topics/03-vision/notes/resnet.md) → [DenseNet](../../topics/03-vision/notes/densenet.md)，再读 [MobileNet v1](../../topics/03-vision/notes/mobilenet-v1.md) | 相加或拼接之后还能否单独读取旧通道？逐通道滤波之后哪一步交换通道信息？ |
-| 检测 | [Faster R-CNN](../../topics/06-detection-segmentation/notes/faster-rcnn.md) → [SSD](../../topics/06-detection-segmentation/notes/ssd.md)（检测头对照）→ [FPN](../../topics/06-detection-segmentation/notes/fpn.md)（多尺度特征） | 分别指出候选框、类别预测和尺度分配发生的位置。 |
+| 检测 | [R-CNN](../../topics/06-detection-segmentation/notes/r-cnn.md) → [Faster R-CNN](../../topics/06-detection-segmentation/notes/faster-rcnn.md) → [SSD](../../topics/06-detection-segmentation/notes/ssd.md)（检测头对照）→ [FPN](../../topics/06-detection-segmentation/notes/fpn.md)（多尺度特征） | 分别指出候选框、类别预测和尺度分配发生的位置。 |
 | 像素分割 | [U-Net](../../topics/06-detection-segmentation/notes/u-net.md)，再与 FPN 图 3 对读 | 编码特征为什么要裁剪？哪一级输出像素类别，哪几级提供区域特征？ |
 
 ## 视图、窗口与遮挡
