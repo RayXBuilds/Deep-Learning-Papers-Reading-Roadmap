@@ -112,6 +112,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 | ResNet、Faster R-CNN 与 [FPN](../topics/06-detection-segmentation/notes/fpn.md) | 组件组合。骨干提供 C2–C5；FPN 融合跨层特征；RPN 和区域分类器消费不同尺度。 |
 | [U-Net](../topics/06-detection-segmentation/notes/u-net.md) 与 FPN | 空间细节恢复的对照。前者跨尺度对齐后拼接，再预测像素；后者投影后相加，供多个尺度上的检测头读取。 |
 
+[图文局部对齐](../topics/07-multimodal/notes/visual-semantic-alignments.md) 将 R-CNN 区域特征与上下文词向量逐个匹配。与 CLIP 的整图整句打分对照时，可追踪模型在哪一步把区域维度压缩成一个数。
+
 ## 比较监督来自哪里
 
 | 方法对照 | 具体变化 | 验证问题 |

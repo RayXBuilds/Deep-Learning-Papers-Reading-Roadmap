@@ -131,3 +131,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [目标网络实测](dqn-target.json)记录逐步复制、每三步复制与终止转移的标签和预测。[推导与验收](../../topics/09-rl-robotics/notes/nature-dqn.md)
 
 [R-CNN 标签实测](rcnn-labels.json)记录相同几何输入在两个阶段的标签。[输入与边界](../../topics/06-detection-segmentation/notes/r-cnn.md)
+
+[图文局部打分实测](region-word-scores.json)记录区域复制前后的得分和全负边界。[输入与推导](../../topics/07-multimodal/notes/visual-semantic-alignments.md)

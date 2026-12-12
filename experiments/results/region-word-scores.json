@@ -1,0 +1,82 @@
+{
+  "source_sha256": "339e4197ad9d297e99d164ad116f1da17143d76ef627046fc9e239f345099fee",
+  "seed": null,
+  "cases": {
+    "separate": {
+      "matrix": [
+        [
+          4,
+          -1
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "word_maxima": [
+        4,
+        3
+      ],
+      "max_sum": 7,
+      "positive_sum": 7
+    },
+    "shared": {
+      "matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "word_maxima": [
+        2,
+        2
+      ],
+      "max_sum": 4,
+      "positive_sum": 4
+    },
+    "shared_duplicate": {
+      "matrix": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "word_maxima": [
+        2,
+        2
+      ],
+      "max_sum": 4,
+      "positive_sum": 8
+    },
+    "negative": {
+      "matrix": [
+        [
+          -2,
+          -4
+        ],
+        [
+          -3,
+          -1
+        ]
+      ],
+      "word_maxima": [
+        -2,
+        -1
+      ],
+      "max_sum": -3,
+      "positive_sum": 0
+    }
+  }
+}

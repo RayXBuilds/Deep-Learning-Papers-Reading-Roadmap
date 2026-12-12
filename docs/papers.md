@@ -62,6 +62,7 @@
 | AdamW / 2017，ICLR 2019 | 解耦权重衰减 | [原文](https://arxiv.org/abs/1711.05101) | [精读初版](../topics/02-training/notes/adamw.md)；adamw_decay.py |
 | BERT / 2018，NAACL 2019 | 双向 Transformer 预训练 | [原文](https://arxiv.org/abs/1810.04805) | [精读初版](../topics/04-language/notes/bert.md)；attention 与 bert_mlm.py；输入扰动和 MLM/NSP 训练未运行 |
 | ViT / 2020，ICLR 2021 | 图像块序列的 Transformer | [原文](https://arxiv.org/abs/2010.11929) | [精读初版](../topics/03-vision/notes/vit.md)；vit_patches.py；分类训练未复现 |
+| 图文局部对齐 / 2014，CVPR 2015 | 区域重复是否改变整句检索排名？ | [原文](https://arxiv.org/abs/1412.2306) | [精读](../topics/07-multimodal/notes/visual-semantic-alignments.md)，重复区域对照已验证 |
 | CLIP / 2021，ICML 2021 | 图文配对监督与对比学习 | [原文](https://arxiv.org/abs/2103.00020) | [精读初版](../topics/07-multimodal/notes/clip.md)；clip_objective.py；预训练及零样本分类未复现 |
 | LoRA / 2021，ICLR 2022 | 冻结权重与低秩适配 | [原文](https://arxiv.org/abs/2106.09685) | [精读初版](../topics/10-transfer/notes/lora.md)；lora_mechanics.py；任务微调未复现 |
 | ELMo / 2018，NAACL-HLT | 同一个词怎样获得随句子变化的表示？ | [原文](https://aclanthology.org/N18-1202.pdf) | [精读初版](../topics/04-language/notes/elmo.md)，未运行 biLM |
@@ -83,4 +84,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-11；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-12；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

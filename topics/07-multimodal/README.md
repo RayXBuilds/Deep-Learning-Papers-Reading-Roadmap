@@ -6,6 +6,7 @@
 
 ## 中文精读与阅读顺序
 
+- [图文局部对齐：候选区域重复会改变检索排名吗？](notes/visual-semantic-alignments.md)
 - [CLIP：怎样把图文配对变成可迁移的分类接口？](notes/clip.md)
 - [Janus-Pro：为什么看图答题和按文字画图需要不同的图像表示？](notes/janus-pro.md)
 
@@ -19,6 +20,6 @@
 
 ## 状态与下一步
 
-旧图像描述论文尚无同题精读；CLIP 不是这些论文的直接替代。
+已补区域与词的局部对齐。其余两份图像描述馆藏仍待逐篇补读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

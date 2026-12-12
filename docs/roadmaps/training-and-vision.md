@@ -14,7 +14,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 | AdamW | L2 正则进入矩估计后，和参数直接衰减有何区别？ | [精读](../../topics/02-training/notes/adamw.md)；核对首步、矩状态与学习率约定 |
 | ViT | 图像块成为 token 后，先验和数据需求怎样变化？ | [精读](../../topics/03-vision/notes/vit.md)；块投影/卷积等价、位置排列实验；分类训练未复现 |
 
-跨模态延伸：[CLIP 精读](../../topics/07-multimodal/notes/clip.md)。在 ViT/ResNet 编码器之外，单独分析图文配对监督与文本类别接口；固定向量实验不代表分类准确率。
+跨模态延伸：从 [R-CNN](../../topics/06-detection-segmentation/notes/r-cnn.md) 进入[图文局部对齐](../../topics/07-multimodal/notes/visual-semantic-alignments.md)，观察同一句话中的词分别选中哪些区域，再读 [CLIP 精读](../../topics/07-multimodal/notes/clip.md)。在 ViT/ResNet 编码器之外，单独分析图文配对监督与文本类别接口；固定向量实验不代表分类准确率。
 
 ## 下一阶段实验（尚未实现）
 

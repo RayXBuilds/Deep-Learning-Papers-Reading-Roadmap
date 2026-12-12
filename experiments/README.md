@@ -261,3 +261,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## R-CNN 候选框的训练标签
 
 运行 `python3 experiments/rcnn_labels.py`，对十个框逐行比较两套标签并检查阈值端点。[推导与验收](../topics/06-detection-segmentation/notes/r-cnn.md) · [实测](results/rcnn-labels.json)
+
+## 图文局部对齐的重复区域对照
+
+运行 `python3 experiments/region_word_scores.py`。固定区域与词的点积，对照两种求和规则是否改变检索顺序。[推导与验收](../topics/07-multimodal/notes/visual-semantic-alignments.md) · [实测](results/region-word-scores.json)
