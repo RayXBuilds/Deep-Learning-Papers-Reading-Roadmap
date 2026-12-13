@@ -265,3 +265,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 图文局部对齐的重复区域对照
 
 运行 `python3 experiments/region_word_scores.py`。固定区域与词的点积，对照两种求和规则是否改变检索顺序。[推导与验收](../topics/07-multimodal/notes/visual-semantic-alignments.md) · [实测](results/region-word-scores.json)
+
+## FCN 整图与逐窗计算
+
+运行 `python3 experiments/fcn_windows.py`，比较五个位置的预测与共享特征的求值次数。[推导与验收](../topics/06-detection-segmentation/notes/fcn.md) · [实测](results/fcn-windows.json)

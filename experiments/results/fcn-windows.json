@@ -1,0 +1,30 @@
+{
+  "source_sha256": "b35774798f41a609dfee3ba867b07a45de4acce2aa1f59b3e6b8854d613e3205",
+  "seed": null,
+  "signal": [
+    2,
+    0,
+    3,
+    1,
+    4,
+    4,
+    2,
+    5
+  ],
+  "crop_scores": [
+    -9,
+    15,
+    -6,
+    1,
+    12
+  ],
+  "dense_scores": [
+    -9,
+    15,
+    -6,
+    1,
+    12
+  ],
+  "crop_feature_evaluations": 15,
+  "shared_feature_evaluations": 7
+}
