@@ -11,6 +11,7 @@
 - [SSD：多层预测怎样把候选框与分类合成一次前向传播？](notes/ssd.md)
 - [FPN：同一幅图上，不同大小的目标应该读取哪一层？](notes/fpn.md)
 - [FCN 如何共享相邻窗口的计算？](notes/fcn.md)
+- [DeepLab 如何用空洞卷积算出采样间隔中的响应？](notes/deeplab-v2.md)
 - [U-Net：怎样用整块图像训练，又保住相邻细胞的边界？](notes/u-net.md)
 
 ## 原始资料
@@ -29,6 +30,6 @@
 
 ## 状态与下一步
 
-R-CNN 已补候选框标签对照。FCN 已补整图与逐窗对照。YOLO、DeepLab 等旧资料仍待对应精读。
+R-CNN 已补候选框标签对照。FCN 已补整图与逐窗对照。DeepLab 已补空洞卷积采样实验。YOLO、实例分割等馆藏仍待精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

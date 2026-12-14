@@ -269,3 +269,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## FCN 整图与逐窗计算
 
 运行 `python3 experiments/fcn_windows.py`，比较五个位置的预测与共享特征的求值次数。[推导与验收](../topics/06-detection-segmentation/notes/fcn.md) · [实测](results/fcn-windows.json)
+
+## DeepLab 空洞卷积的取样位置
+
+运行 `python3 experiments/deeplab_atrous.py`，只改变奇数下标的一个值，比较二倍抽样与空洞卷积的响应。[推导与验收](../topics/06-detection-segmentation/notes/deeplab-v2.md) · [实测](results/deeplab-atrous.json)
