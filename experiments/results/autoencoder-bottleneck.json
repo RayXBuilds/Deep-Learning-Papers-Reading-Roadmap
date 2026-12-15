@@ -1,0 +1,70 @@
+{
+  "source_sha256": "93021e5147d226b3316719931bd22d37c8d7530c82b2e0418fb42b48892a3d8d",
+  "seed": null,
+  "training_points": [
+    [
+      -2,
+      2
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "model": {
+    "variances": [
+      2,
+      0.56
+    ],
+    "covariance": 0.0,
+    "pca_height": 1.2,
+    "relu_slopes": [
+      1.0,
+      1.0
+    ]
+  },
+  "test": [
+    {
+      "code": -1.5,
+      "true_y": 1.5,
+      "relu_y": 1.5,
+      "pca_error": 0.09000000000000002,
+      "relu_error": 0.0
+    },
+    {
+      "code": -0.5,
+      "true_y": 0.5,
+      "relu_y": 0.5,
+      "pca_error": 0.48999999999999994,
+      "relu_error": 0.0
+    },
+    {
+      "code": 0.5,
+      "true_y": 0.5,
+      "relu_y": 0.5,
+      "pca_error": 0.48999999999999994,
+      "relu_error": 0.0
+    },
+    {
+      "code": 1.5,
+      "true_y": 1.5,
+      "relu_y": 1.5,
+      "pca_error": 0.09000000000000002,
+      "relu_error": 0.0
+    }
+  ],
+  "pca_mean_squared_distance": 0.29,
+  "relu_mean_squared_distance": 0.0
+}

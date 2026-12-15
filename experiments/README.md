@@ -273,3 +273,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## DeepLab 空洞卷积的取样位置
 
 运行 `python3 experiments/deeplab_atrous.py`，只改变奇数下标的一个值，比较二倍抽样与空洞卷积的响应。[推导与验收](../topics/06-detection-segmentation/notes/deeplab-v2.md) · [实测](results/deeplab-atrous.json)
+
+## 深度自编码器与一维 PCA
+
+运行 `python3 experiments/autoencoder_bottleneck.py`，固定一维编码，比较 PCA 和分段线性解码器在四个留出点的重构误差。[手算与验收](../topics/01-foundations/notes/deep-autoencoder.md) · [实测](results/autoencoder-bottleneck.json)

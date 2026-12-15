@@ -6,6 +6,7 @@
 
 | 起点 → 终点 | 关系类型 | 如何理解 | 不应推断 |
 |---|---|---|---|
+| [深度自编码器](../topics/01-foundations/notes/deep-autoencoder.md) ↔ [VAE](../topics/05-generative/notes/vae.md) | 目标对照 | 固定输入看重构，再检查近似后验如何受先验约束 | 低重构误差足以保证从先验采样的质量 |
 | [AlexNet](../topics/03-vision/notes/alexnet.md) ↔ [Dropout](../topics/02-training/notes/dropout.md) | 组件与实例 | 在全连接隐藏层追踪训练掩码与推理缩放 | 所有子网的最终预测都能由缩放精确平均 |
 | [VGG](../topics/03-vision/notes/vgg.md) ↔ [GoogLeNet](../topics/03-vision/notes/googlenet.md) | 架构对照 | 串联小核与多尺度分支拼接形成不同计算路径 | 相同输出尺寸意味着相同计算量 |
 | [word2vec](../topics/04-language/notes/word2vec.md) → [Seq2Seq](../topics/04-language/notes/seq2seq.md) | 输入表示 | 对照邻词监督与译文监督如何更新查表向量 | 原翻译模型使用了预训练词向量 |
