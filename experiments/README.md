@@ -277,3 +277,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 深度自编码器与一维 PCA
 
 运行 `python3 experiments/autoencoder_bottleneck.py`，固定一维编码，比较 PCA 和分段线性解码器在四个留出点的重构误差。[手算与验收](../topics/01-foundations/notes/deep-autoencoder.md) · [实测](results/autoencoder-bottleneck.json)
+
+## 深度信念网络的先验更新
+
+运行 `python3 experiments/dbn_prior.py`，枚举二值观测与隐状态，对照两种识别分布下的似然和变分下界。[推导与验收](../topics/01-foundations/notes/deep-belief-nets.md) · [实测](results/dbn-prior.json)

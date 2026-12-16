@@ -50,6 +50,7 @@
 | Adam / 2014，ICLR 2015 | 自适应矩估计与偏差校正 | [原文](https://arxiv.org/abs/1412.6980) | [精读初版](../topics/02-training/notes/adam.md)；adam |
 | Bahdanau Attention / 2014，ICLR 2015 | 动态读取源序列 | [原文](https://arxiv.org/abs/1409.0473) | [精读初版](../topics/04-language/notes/bahdanau-attention.md)；additive_attention.py |
 | Transformer / 2017 | 用注意力组织序列计算 | [原文](https://arxiv.org/abs/1706.03762) | [精读初版](../topics/04-language/notes/transformer.md)；attention |
+| 深度信念网络 / 2006，Neural Computation | 改善隐层先验何时能提高数据似然？ | [原文](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf) | [精读](../topics/01-foundations/notes/deep-belief-nets.md)，二值先验与下界已验证 |
 | 深度自编码器 / 2006，Science | 一维编码如何还原弯曲的数据？ | [原文](https://www.cs.toronto.edu/~hinton/absps/science.pdf) | [精读](../topics/01-foundations/notes/deep-autoencoder.md)，一维 PCA 与非线性解码对照已验证 |
 | VAE / 2013，ICLR 2014 | 近似后验、变分目标与重参数化 | [原文](https://arxiv.org/abs/1312.6114) | [精读初版](../topics/05-generative/notes/vae.md)；vae_objectives.py |
 | VAE 输入跳跃 / 2026 | 重构坐标与生成评价 | [原文](https://arxiv.org/abs/2610.37456) | [精读初版](../topics/05-generative/notes/vae-input-skip.md)；共享 VAE 机制实验；预印本评审状态未独立核实 |
@@ -87,4 +88,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-15；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-16；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

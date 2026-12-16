@@ -139,3 +139,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [空洞卷积实测](deeplab-atrous.json)记录单点变化前后两组抽样与稠密输出。[输入与边界](../../topics/06-detection-segmentation/notes/deeplab-v2.md)
 
 [一维编码实测](autoencoder-bottleneck.json)记录训练点、拟合系数与四个测试点的平方重构误差。[输入与局限](../../topics/01-foundations/notes/deep-autoencoder.md)
+
+[先验更新实测](dbn-prior.json)记录两种识别分布下更新前后的平均对数似然与下界。[输入与推导](../../topics/01-foundations/notes/deep-belief-nets.md)

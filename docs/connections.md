@@ -6,6 +6,7 @@
 
 | 起点 → 终点 | 关系类型 | 如何理解 | 不应推断 |
 |---|---|---|---|
+| [深度信念网络](../topics/01-foundations/notes/deep-belief-nets.md) 与深度自编码器 | 组件联系 | 同样逐层训练 RBM，随后分别微调生成模型与重构网络 | 逐层初始化相同就意味着最终目标相同 |
 | [深度自编码器](../topics/01-foundations/notes/deep-autoencoder.md) ↔ [VAE](../topics/05-generative/notes/vae.md) | 目标对照 | 固定输入看重构，再检查近似后验如何受先验约束 | 低重构误差足以保证从先验采样的质量 |
 | [AlexNet](../topics/03-vision/notes/alexnet.md) ↔ [Dropout](../topics/02-training/notes/dropout.md) | 组件与实例 | 在全连接隐藏层追踪训练掩码与推理缩放 | 所有子网的最终预测都能由缩放精确平均 |
 | [VGG](../topics/03-vision/notes/vgg.md) ↔ [GoogLeNet](../topics/03-vision/notes/googlenet.md) | 架构对照 | 串联小核与多尺度分支拼接形成不同计算路径 | 相同输出尺寸意味着相同计算量 |

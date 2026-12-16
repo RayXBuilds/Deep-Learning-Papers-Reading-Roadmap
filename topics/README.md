@@ -6,7 +6,7 @@
 
 | 专题 | 中文精读 | 原始 PDF | 阅读重点 |
 |---|---:|---:|---|
-| [基础与综述](01-foundations/README.md) | 1 | 4 | 用深度自编码器比较线性与非线性降维，再读 VAE。 |
+| [基础与综述](01-foundations/README.md) | 2 | 4 | 从自编码器的重构读到深度信念网络的逐层训练，再比较 VAE 的下界。 |
 | [训练、归一化与优化](02-training/README.md) | 6 | 13 | 先读 Dropout、BN/LN 与 Adam，再比较 AdamW 和精确注意力计算。 |
 | [视觉骨干与自监督](03-vision/README.md) | 12 | 4 | AlexNet → VGG / GoogLeNet → ResNet / DenseNet / MobileNet → ViT / Swin；自监督分支比较 MoCo、SimCLR、BYOL 与 MAE。 |
 | [语言、序列与大模型](04-language/README.md) | 22 | 25 | word2vec → Seq2Seq → Attention → Transformer；再比较 ELMo、GPT、BERT、XLNet、T5，接续规模化、对齐与新架构。 |
@@ -19,4 +19,4 @@
 | [视觉跟踪](11-tracking/README.md) | 3 | 3 | 先区分逐帧检测与跨帧目标关联，再阅读相关滤波、紧凑表示与全卷积跟踪资料。 |
 | [框架实践与历史教程](12-practice/README.md) | 0 | 5 | 将旧框架教材和课件作为时代资料；动手验证以 experiments 的当前命令为准。 |
 
-共 80 篇精读初版、112 个原始 PDF；两者不是同一计数口径。保留资料不等于完成精读，专题页分别标明覆盖与缺口。
+共 81 篇精读初版、112 个原始 PDF；两者不是同一计数口径。保留资料不等于完成精读，专题页分别标明覆盖与缺口。

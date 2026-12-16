@@ -1,0 +1,50 @@
+{
+  "source_sha256": "b73ddec5a8f4f7f12e4e903f59a9c2424177487fbe7f0fef9fea87f5812f363a",
+  "seed": null,
+  "data": [
+    0.25,
+    0.75
+  ],
+  "decoder": [
+    [
+      0.8,
+      0.2
+    ],
+    [
+      0.2,
+      0.8
+    ]
+  ],
+  "initially_exact": {
+    "q_one_given_x": [
+      0.2,
+      0.8
+    ],
+    "before": {
+      "prior_one": 0.5,
+      "bound": -0.69314718056,
+      "log_likelihood": -0.69314718056
+    },
+    "after": {
+      "prior_one": 0.65,
+      "bound": -0.647446639035,
+      "log_likelihood": -0.618624086383
+    }
+  },
+  "uninformative": {
+    "q_one_given_x": [
+      0.35,
+      0.35
+    ],
+    "before": {
+      "prior_one": 0.5,
+      "bound": -1.065963350483,
+      "log_likelihood": -0.69314718056
+    },
+    "after": {
+      "prior_one": 0.35,
+      "bound": -1.020262808958,
+      "log_likelihood": -0.800606774983
+    }
+  }
+}

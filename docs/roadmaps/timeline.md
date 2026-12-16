@@ -4,7 +4,7 @@
 
 | 年份 | 已有精读 |
 |---|---|
-| 2006 | [深度自编码器](../../topics/01-foundations/notes/deep-autoencoder.md) |
+| 2006 | [深度信念网络](../../topics/01-foundations/notes/deep-belief-nets.md)、[深度自编码器](../../topics/01-foundations/notes/deep-autoencoder.md) |
 | 2012 | [AlexNet](../../topics/03-vision/notes/alexnet.md) |
 | 2013 | [R-CNN（CVPR 2014）](../../topics/06-detection-segmentation/notes/r-cnn.md)、[Playing Atari](../../topics/09-rl-robotics/notes/playing-atari.md)、[DLT](../../topics/11-tracking/notes/dlt.md)、[深层 RNN 语音识别](../../topics/04-language/notes/deep-rnn-speech.md)、[word2vec（CBOW / Skip-gram）](../../topics/04-language/notes/word2vec.md)、[VAE](../../topics/05-generative/notes/vae.md) |
 | 2014 | [FCN（CVPR 2015）](../../topics/06-detection-segmentation/notes/fcn.md)、[图文局部对齐（CVPR 2015）](../../topics/07-multimodal/notes/visual-semantic-alignments.md)、[神经图灵机](../../topics/08-memory/notes/neural-turing-machines.md)、[字符级语音识别与期望词错率](../../topics/04-language/notes/character-ctc-speech.md)、[知识蒸馏（workshop；arXiv 2015）](../../topics/10-transfer/notes/knowledge-distillation.md)、[Dropout](../../topics/02-training/notes/dropout.md)、[VGG](../../topics/03-vision/notes/vgg.md)、[GoogLeNet](../../topics/03-vision/notes/googlenet.md)、[Seq2Seq](../../topics/04-language/notes/seq2seq.md)、[Adam](../../topics/02-training/notes/adam.md)、[Bahdanau Attention](../../topics/04-language/notes/bahdanau-attention.md)、[GAN](../../topics/05-generative/notes/gan.md) |
