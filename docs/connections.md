@@ -23,6 +23,7 @@
 | [BERT](../topics/04-language/notes/bert.md) ↔ [CLIP](../topics/07-multimodal/notes/clip.md) | 目标对照 | token 标签的 MLM 对照批内图文配对索引；候选文本改变分类接口 | 共用 Transformer 就具有相同预训练任务，或 CLIP 本身生成图像 |
 | [BERT](../topics/04-language/notes/bert.md) ↔ [LoRA](../topics/10-transfer/notes/lora.md) | 适配策略对照 | 全参数微调对照冻结基础权重、学习任务增量；不改变预训练目标的定义 | 低秩增量意味着基础模型被压缩，或冻结权重就能停止输入梯度 |
 | Transformer → [LoRA](../topics/10-transfer/notes/lora.md) | 组件联系 | 选择注意力投影等线性层学习增量；合并要求确定性的线性分支 | 训练态 dropout 或合并后仍开启分支也自动等价 |
+| [深度自编码器](../topics/01-foundations/notes/deep-autoencoder.md) → [初始化与动量](../topics/02-training/notes/initialization-momentum.md) | 训练问题延续 | 在相同重构任务中考察逐层预训练与稀疏随机初始化，比较动量策略 | 训练误差下降足以推断测试误差下降 |
 | [Adam](../topics/02-training/notes/adam.md) → [AdamW](../topics/02-training/notes/adamw.md) | 优化与正则化 | 衰减不进入一阶/二阶矩；比较实现前统一学习率与衰减系数约定 | L2 与解耦衰减总等价，或解耦后衰减量就与学习率无关 |
 | [VAE](../topics/05-generative/notes/vae.md) ↔ [DDPM](../topics/05-generative/notes/ddpm.md) | 概率建模对照 | 学习近似后验与固定前向加噪链的变分目标对照 | DDPM 只是给 VAE 更换编码器 |
 | [VAE](../topics/05-generative/notes/vae.md) → [输入跳跃](../topics/05-generative/notes/vae-input-skip.md) | 评价问题延续 | 先写出归一化似然，再区分重构坐标与生成分布 | MSE 降低必然改善生成质量 |

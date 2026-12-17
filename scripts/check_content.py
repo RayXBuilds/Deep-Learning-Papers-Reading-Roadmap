@@ -44,6 +44,7 @@ def main():
     if not notes:
         errors.append('No reading notes found in topics/*/notes/')
     published_sources = {
+        'initialization-momentum.md': 'https://proceedings.mlr.press/v28/sutskever13.pdf',
         'deep-belief-nets.md': 'https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf',
         'deep-autoencoder.md': 'https://www.cs.toronto.edu/~hinton/absps/science.pdf',
         'nature-dqn.md': 'https://doi.org/10.1038/nature14236',

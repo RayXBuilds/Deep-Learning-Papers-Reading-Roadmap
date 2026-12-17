@@ -281,3 +281,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 深度信念网络的先验更新
 
 运行 `python3 experiments/dbn_prior.py`，枚举二值观测与隐状态，对照两种识别分布下的似然和变分下界。[推导与验收](../topics/01-foundations/notes/deep-belief-nets.md) · [实测](results/dbn-prior.json)
+
+## 经典动量与 Nesterov 前瞻
+
+运行 `python3 experiments/momentum_lookahead.py`，在三种曲率下比较两种方法经过最低点时的轨迹。[推导与验收](../topics/02-training/notes/initialization-momentum.md) · [实测](results/momentum-lookahead.json)

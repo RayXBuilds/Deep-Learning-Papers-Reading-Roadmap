@@ -2,13 +2,14 @@
 
 [全部专题](../README.md) · [首页](../../README.md) · [年份索引](../../docs/roadmaps/timeline.md)
 
-先读 Dropout、BN/LN 与 Adam，再比较 AdamW 和精确注意力计算。
+先读 Dropout 和 BN/LN，再从初始化与动量读到 Adam、AdamW，最后看精确注意力计算。
 
 ## 中文精读与阅读顺序
 
 - [Dropout：什么量能在测试时用一次缩放估计？](notes/dropout.md)
 - [Batch Normalization：统计量从哪里来？](notes/batch-normalization.md)
 - [Layer Normalization：为什么不需要同批其他样本？](notes/layer-normalization.md)
+- [初始化与动量如何影响更新方向？](notes/initialization-momentum.md)
 - [Adam：梯度历史怎样变成参数步长？](notes/adam.md)
 - [AdamW：L2 正则为什么不等于 Adam 的权重衰减？](notes/adamw.md)
 - [FlashAttention：一行 softmax 如何跨块归一化？](notes/flashattention.md)
@@ -28,7 +29,7 @@
 - [Adam_ A method for stochastic optimization](<papers/optimization/Adam_%20A%20method%20for%20stochastic%20optimization.pdf>) · [同题精读](notes/adam.md)
 - [Deep compression_ Compressing deep neural network with pruning, trained quantization and huffman coding](<papers/optimization/Deep%20compression_%20Compressing%20deep%20neural%20network%20with%20pruning%2C%20trained%20quantization%20and%20huffman%20coding.pdf>)
 - [Learning to learn by gradient descent by gradient descent](<papers/optimization/Learning%20to%20learn%20by%20gradient%20descent%20by%20gradient%20descent.pdf>)
-- [On the importance of initialization and momentum in deep learning](<papers/optimization/On%20the%20importance%20of%20initialization%20and%20momentum%20in%20deep%20learning.pdf>)
+- [On the importance of initialization and momentum in deep learning](<papers/optimization/On%20the%20importance%20of%20initialization%20and%20momentum%20in%20deep%20learning.pdf>) · [同题精读](notes/initialization-momentum.md)
 - [SqueezeNet_ AlexNet-level accuracy with 50x fewer parameters and_ 1MB model size](<papers/optimization/SqueezeNet_%20AlexNet-level%20accuracy%20with%2050x%20fewer%20parameters%20and_%201MB%20model%20size.pdf>)
 
 ## 状态与下一步
