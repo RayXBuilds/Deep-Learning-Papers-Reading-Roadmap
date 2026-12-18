@@ -2,7 +2,7 @@
 
 [全部专题](../README.md) · [首页](../../README.md) · [年份索引](../../docs/roadmaps/timeline.md)
 
-先读 Dropout 和 BN/LN，再从初始化与动量读到 Adam、AdamW，最后看精确注意力计算。
+先读 Dropout 和 BN/LN，再读初始化与动量、Net2Net、Adam 和 AdamW，最后看精确注意力计算。
 
 ## 中文精读与阅读顺序
 
@@ -10,6 +10,7 @@
 - [Batch Normalization：统计量从哪里来？](notes/batch-normalization.md)
 - [Layer Normalization：为什么不需要同批其他样本？](notes/layer-normalization.md)
 - [初始化与动量如何影响更新方向？](notes/initialization-momentum.md)
+- [Net2Net 扩宽后为什么只走一步就分开了？](notes/net2net.md)
 - [Adam：梯度历史怎样变成参数步长？](notes/adam.md)
 - [AdamW：L2 正则为什么不等于 Adam 的权重衰减？](notes/adamw.md)
 - [FlashAttention：一行 softmax 如何跨块归一化？](notes/flashattention.md)
@@ -24,7 +25,7 @@
 - [Dropout_ A Simple Way to Prevent Neural Networks from](<papers/model-components/Dropout_%20A%20Simple%20Way%20to%20Prevent%20Neural%20Networks%20from.pdf>) · [同题精读](notes/dropout.md)
 - [Improving neural networks by preventing](<papers/model-components/Improving%20neural%20networks%20by%20preventing.pdf>)
 - [Layer Normalization](<papers/model-components/Layer%20Normalization.pdf>) · [同题精读](notes/layer-normalization.md)
-- [Net2net_ Accelerating learning via knowledge transfer](<papers/model-components/Net2net_%20Accelerating%20learning%20via%20knowledge%20transfer.pdf>)
+- [Net2net_ Accelerating learning via knowledge transfer](<papers/model-components/Net2net_%20Accelerating%20learning%20via%20knowledge%20transfer.pdf>) · [同题精读](notes/net2net.md)
 - [Network Morphism](<papers/model-components/Network%20Morphism.pdf>)
 - [Adam_ A method for stochastic optimization](<papers/optimization/Adam_%20A%20method%20for%20stochastic%20optimization.pdf>) · [同题精读](notes/adam.md)
 - [Deep compression_ Compressing deep neural network with pruning, trained quantization and huffman coding](<papers/optimization/Deep%20compression_%20Compressing%20deep%20neural%20network%20with%20pruning%2C%20trained%20quantization%20and%20huffman%20coding.pdf>)
@@ -34,6 +35,6 @@
 
 ## 状态与下一步
 
-压缩、合成梯度、网络变形和元优化仍待精读。
+Net2Net 已补读，下一步可对照 Network Morphism。压缩、合成梯度和元优化仍待精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

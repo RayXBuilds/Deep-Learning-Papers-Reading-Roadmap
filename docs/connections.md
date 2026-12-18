@@ -159,6 +159,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 ## 学生从教师得到什么信息
 
+[Net2Net](../topics/02-training/notes/net2net.md) 与[经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md)可作方法对照。若能给新旧单元建立对应关系，扩宽时直接分摊出边权重就能保留教师的预测函数。蒸馏通过样本传递输出分布，不要求单元一一对应。两者都不能仅凭当前预测相同就断言下一步更新也相同。
+
 [经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md) 与 [DeepSeek-R1](../topics/04-language/notes/deepseek-r1.md) 构成监督方式对照。前者匹配分类器给出的整个类别分布，后者的小模型在教师生成的轨迹上做监督学习。只有前一种输入直接给出未被选中类别的相对概率。
 
 [Policy Distillation](../topics/10-transfer/notes/policy-distillation.md) 接续上述软目标构造，用教师动作价值形成目标分布。结合 [Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 可验证：同一状态中所有动作共享的价值偏移会在教师 softmax 中抵消，动作差距与温度的比值决定赔率。

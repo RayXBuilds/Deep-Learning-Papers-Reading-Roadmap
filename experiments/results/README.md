@@ -143,3 +143,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [先验更新实测](dbn-prior.json)记录两种识别分布下更新前后的平均对数似然与下界。[输入与推导](../../topics/01-foundations/notes/deep-belief-nets.md)
 
 [动量前瞻实测](momentum-lookahead.json)记录三种曲率下两种方法的八步位置。[输入与推导](../../topics/02-training/notes/initialization-momentum.md)
+
+[Net2Net 扩宽实测](net2wider.json)记录五个输入上的输出误差，以及固定学习率和分组调整学习率时的一步预测。[输入与推导](../../topics/02-training/notes/net2net.md)

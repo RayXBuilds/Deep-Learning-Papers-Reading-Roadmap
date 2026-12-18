@@ -285,3 +285,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## 经典动量与 Nesterov 前瞻
 
 运行 `python3 experiments/momentum_lookahead.py`，在三种曲率下比较两种方法经过最低点时的轨迹。[推导与验收](../topics/02-training/notes/initialization-momentum.md) · [实测](results/momentum-lookahead.json)
+
+## Net2Net 的扩宽与一步更新
+
+运行 `python3 experiments/net2wider.py`，比较直接复制和分摊出边权重，再冻结隐藏层检查一步 SGD 对各组总权重的影响。[推导与验收](../topics/02-training/notes/net2net.md) · [实测](results/net2wider.json)

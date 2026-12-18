@@ -48,6 +48,7 @@
 | BatchNorm / 2015 | 跨样本统计与训练/推理 | [原文](https://arxiv.org/abs/1502.03167) | [精读初版](../topics/02-training/notes/batch-normalization.md)；normalization 与 bn_jacobian.py（统计量求导/冻结对照） |
 | LayerNorm / 2016 | 单样本内部统计 | [原文](https://arxiv.org/abs/1607.06450) | [精读初版](../topics/02-training/notes/layer-normalization.md)；normalization；含统计轴/仿射输出手算对照 |
 | 初始化与动量 / 2013，ICML | 前瞻位置的梯度怎样改变惯性？ | [原文](https://proceedings.mlr.press/v28/sutskever13.pdf) | [精读](../topics/02-training/notes/initialization-momentum.md)，三种曲率的轨迹已验证 |
+| Net2Net / 2015，ICLR 2016 | 扩宽时如何保持初始输出？ | [原文](https://arxiv.org/abs/1511.05641) | [精读](../topics/02-training/notes/net2net.md)，输出等价与一步更新差异已验证 |
 | Adam / 2014，ICLR 2015 | 自适应矩估计与偏差校正 | [原文](https://arxiv.org/abs/1412.6980) | [精读初版](../topics/02-training/notes/adam.md)；adam |
 | Bahdanau Attention / 2014，ICLR 2015 | 动态读取源序列 | [原文](https://arxiv.org/abs/1409.0473) | [精读初版](../topics/04-language/notes/bahdanau-attention.md)；additive_attention.py |
 | Transformer / 2017 | 用注意力组织序列计算 | [原文](https://arxiv.org/abs/1706.03762) | [精读初版](../topics/04-language/notes/transformer.md)；attention |
@@ -89,4 +90,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-17；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-18；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
