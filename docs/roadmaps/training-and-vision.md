@@ -12,6 +12,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 | BN / LN | 统计对象和推理方式怎样不同？ | [BN](../../topics/02-training/notes/batch-normalization.md)、[LN](../../topics/02-training/notes/layer-normalization.md)；改变同批其他样本；用 bn_jacobian.py 检查统计量求导与冻结对照 |
 | 初始化与动量 | 走到最低点后为什么会离开？ | [精读](../../topics/02-training/notes/initialization-momentum.md)，手算经典动量与 NAG 的第二步，标明求梯度的位置 |
 | Net2Net | 扩宽后预测相同，更新也相同吗？ | [精读](../../topics/02-training/notes/net2net.md)，把一个单元复制成三份，手算组内出边权重之和如何变化 |
+| Network Morphism | 加深 tanh 网络时如何保留原输出？ | [精读](../../topics/02-training/notes/network-morphism.md)，对照乘积相同的两组矩阵，检查中间激活的作用 |
 | Adam | 梯度历史怎样影响步长？ | [精读](../../topics/02-training/notes/adam.md)；记录不同学习率与停止条件 |
 | AdamW | L2 正则进入矩估计后，和参数直接衰减有何区别？ | [精读](../../topics/02-training/notes/adamw.md)；核对首步、矩状态与学习率约定 |
 | ViT | 图像块成为 token 后，先验和数据需求怎样变化？ | [精读](../../topics/03-vision/notes/vit.md)；块投影/卷积等价、位置排列实验；分类训练未复现 |

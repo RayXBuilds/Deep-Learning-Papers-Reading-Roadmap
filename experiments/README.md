@@ -289,3 +289,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## Net2Net 的扩宽与一步更新
 
 运行 `python3 experiments/net2wider.py`，比较直接复制和分摊出边权重，再冻结隐藏层检查一步 SGD 对各组总权重的影响。[推导与验收](../topics/02-training/notes/net2net.md) · [实测](results/net2wider.json)
+
+## Network Morphism 的中间激活
+
+运行 `python3 experiments/network_morphism.py`，比较两组乘积相同的矩阵在三种激活参数下的输出。[推导与验收](../topics/02-training/notes/network-morphism.md) · [实测](results/network-morphism.json)

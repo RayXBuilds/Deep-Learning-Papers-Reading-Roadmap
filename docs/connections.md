@@ -159,6 +159,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 ## 学生从教师得到什么信息
 
+[Network Morphism](../topics/02-training/notes/network-morphism.md) 延续 [Net2Net](../topics/02-training/notes/net2net.md) 加深网络时如何继承原函数的问题。对 tanh，重复激活会改变数值。先将原矩阵分解为两个因子，再将中间激活初始化为恒等映射，就能保留原输出。中间激活发生变化后，因子的尺度也会影响预测。
+
 [Net2Net](../topics/02-training/notes/net2net.md) 与[经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md)可作方法对照。若能给新旧单元建立对应关系，扩宽时直接分摊出边权重就能保留教师的预测函数。蒸馏通过样本传递输出分布，不要求单元一一对应。两者都不能仅凭当前预测相同就断言下一步更新也相同。
 
 [经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md) 与 [DeepSeek-R1](../topics/04-language/notes/deepseek-r1.md) 构成监督方式对照。前者匹配分类器给出的整个类别分布，后者的小模型在教师生成的轨迹上做监督学习。只有前一种输入直接给出未被选中类别的相对概率。

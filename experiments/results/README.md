@@ -145,3 +145,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [动量前瞻实测](momentum-lookahead.json)记录三种曲率下两种方法的八步位置。[输入与推导](../../topics/02-training/notes/initialization-momentum.md)
 
 [Net2Net 扩宽实测](net2wider.json)记录五个输入上的输出误差，以及固定学习率和分组调整学习率时的一步预测。[输入与推导](../../topics/02-training/notes/net2net.md)
+
+[Network Morphism 实测](network-morphism.json)记录两种矩阵分解在 25 个输入上的最大输出误差和相互差异。[输入与推导](../../topics/02-training/notes/network-morphism.md)
