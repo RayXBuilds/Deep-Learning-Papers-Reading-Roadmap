@@ -2,11 +2,13 @@
 
 [全部专题](../README.md) · [首页](../../README.md) · [年份索引](../../docs/roadmaps/timeline.md)
 
-先学习价值与策略优化，再进入控制、抓取、导航及仿真迁移；算法与应用分别归档。
+从 DQN 的价值估计读到 TRPO 的策略更新，再进入控制、抓取、导航及仿真迁移。
 
 ## 中文精读与阅读顺序
 
-先读 [Playing Atari](notes/playing-atari.md)，用奖励裁剪的反例理解动作价值，接着读 [Nature DQN](notes/nature-dqn.md)，手算同一转移的标签何时改变，再读 [Dueling Networks](notes/dueling-networks.md)。先手算只更新一个动作后整行估值的变化，再看图 3 的策略评估对照。随后可读迁移专题的 [Policy Distillation](../10-transfer/notes/policy-distillation.md)，将动作价值转成学生的监督目标。
+先读 [Playing Atari](notes/playing-atari.md)，用奖励裁剪的反例理解动作价值，接着读 [Nature DQN](notes/nature-dqn.md)，手算同一转移的标签何时改变，再读 [Dueling Networks](notes/dueling-networks.md)。先手算只更新一个动作后整行估值的变化，再看图 3 的策略评估对照。
+
+接着读 [TRPO](notes/trpo.md)，对照平均 KL 和最大 KL，检查策略改变后哪些状态会更常出现。随后可读迁移专题的 [Policy Distillation](../10-transfer/notes/policy-distillation.md)，将动作价值转成学生的监督目标。
 
 ## 原始资料
 
@@ -19,7 +21,7 @@
 - [Dueling Network Architectures for Deep Reinforcement Learning](<papers/reinforcement-learning/Dueling%20Network%20Architectures%20for%20Deep%20Reinforcement%20Learning.pdf>)
 - [Mastering the game of Go with deep](<papers/reinforcement-learning/Mastering%20the%20game%20of%20Go%20with%20deep.pdf>)
 - [Playing Atari with Deep Reinforcement Learning](<papers/reinforcement-learning/Playing%20Atari%20with%20Deep%20Reinforcement%20Learning.pdf>)
-- [Trust Region Policy Optimization](<papers/reinforcement-learning/Trust%20Region%20Policy%20Optimization.pdf>)
+- [Trust Region Policy Optimization](<papers/reinforcement-learning/Trust%20Region%20Policy%20Optimization.pdf>) · [同题精读](notes/trpo.md)
 - [Collective Robot Reinforcement Learning with Distributed Asynchronous Guided Policy Search](<papers/robotics/Collective%20Robot%20Reinforcement%20Learning%20with%20Distributed%20Asynchronous%20Guided%20Policy%20Search.pdf>)
 - [Deep Reinforcement Learning for Robotic Manipulation with Asynchronous Off-Policy Updates](<papers/robotics/Deep%20Reinforcement%20Learning%20for%20Robotic%20Manipulation%20with%20Asynchronous%20Off-Policy%20Updates.pdf>)
 - [End-to-End Training of Deep Visuomotor Policies](<papers/robotics/End-to-End%20Training%20of%20Deep%20Visuomotor%20Policies.pdf>)
@@ -32,6 +34,6 @@
 
 ## 状态与下一步
 
-已补 Dueling Networks 的精读与输出头验证。2013 年 Playing Atari 已补奖励裁剪对照。2015 年 Nature DQN 已补目标网络更新周期对照。策略优化、连续控制及机器人应用仍待独立精读。
+已补 Dueling Networks 的精读与输出头验证。2013 年 Playing Atari 已补奖励裁剪对照。2015 年 Nature DQN 已补目标网络更新周期对照。TRPO 已补代理目标与真实回报的对照。异步策略训练、连续控制及机器人应用仍待独立精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

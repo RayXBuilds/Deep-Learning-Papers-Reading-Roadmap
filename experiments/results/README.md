@@ -147,3 +147,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [Net2Net 扩宽实测](net2wider.json)记录五个输入上的输出误差，以及固定学习率和分组调整学习率时的一步预测。[输入与推导](../../topics/02-training/notes/net2net.md)
 
 [Network Morphism 实测](network-morphism.json)记录两种矩阵分解在 25 个输入上的最大输出误差和相互差异。[输入与推导](../../topics/02-training/notes/network-morphism.md)
+
+[TRPO 实测](trpo-occupancy.json)记录四组候选策略的代理变化、精确折扣回报变化、交互项和 KL 散度。[输入与推导](../../topics/09-rl-robotics/notes/trpo.md)

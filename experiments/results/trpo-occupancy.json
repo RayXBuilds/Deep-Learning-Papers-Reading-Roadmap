@@ -1,0 +1,67 @@
+{
+  "source_sha256": "d782e84c93d806aa7b70543b8ca3272af5807e7cb6ba4cd317d26ebfe76feaef",
+  "seed": null,
+  "gamma": 0.9,
+  "budget": 0.01,
+  "tolerance": 1e-12,
+  "old_policy": [
+    0.001,
+    0.9
+  ],
+  "reported_decimals": 12,
+  "cases": {
+    "unchanged": {
+      "policy": [
+        0.001,
+        0.9
+      ],
+      "surrogate_change": 0.0,
+      "return_change": 0.0,
+      "interaction": 0.0,
+      "kl_start": 0.0,
+      "kl_rare": 0.0,
+      "mean_kl": 0.0,
+      "max_kl": 0.0
+    },
+    "start_only": {
+      "policy": [
+        0.01,
+        0.9
+      ],
+      "surrogate_change": 0.034105263158,
+      "return_change": 0.034105263158,
+      "interaction": 0.0,
+      "kl_start": 0.006738200591,
+      "kl_rare": 0.0,
+      "mean_kl": 0.003546421364,
+      "max_kl": 0.006738200591
+    },
+    "rare_only": {
+      "policy": [
+        0.001,
+        0.2
+      ],
+      "surrogate_change": -0.006631578947,
+      "return_change": -0.006631578947,
+      "interaction": -0.0,
+      "kl_start": 0.0,
+      "kl_rare": 1.145725502931,
+      "mean_kl": 0.00054271208,
+      "max_kl": 1.145725502931
+    },
+    "both": {
+      "policy": [
+        0.01,
+        0.2
+      ],
+      "surrogate_change": 0.027473684211,
+      "return_change": -0.032210526316,
+      "interaction": -0.059684210526,
+      "kl_start": 0.006738200591,
+      "kl_rare": 1.145725502931,
+      "mean_kl": 0.004089133444,
+      "max_kl": 1.145725502931
+    }
+  },
+  "passed": true
+}

@@ -293,3 +293,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## Network Morphism 的中间激活
 
 运行 `python3 experiments/network_morphism.py`，比较两组乘积相同的矩阵在三种激活参数下的输出。[推导与验收](../topics/02-training/notes/network-morphism.md) · [实测](results/network-morphism.json)
+
+## TRPO 的代理目标与状态访问频率
+
+运行 `python3 experiments/trpo_occupancy.py`，在两步循环中分别改变进入岔路的概率和岔路上的动作分布，比较平均 KL、最大 KL、代理目标与真实回报。[推导与验收](../topics/09-rl-robotics/notes/trpo.md) · [实测](results/trpo-occupancy.json)
