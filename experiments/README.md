@@ -297,3 +297,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## TRPO 的代理目标与状态访问频率
 
 运行 `python3 experiments/trpo_occupancy.py`，在两步循环中分别改变进入岔路的概率和岔路上的动作分布，比较平均 KL、最大 KL、代理目标与真实回报。[推导与验收](../topics/09-rl-robotics/notes/trpo.md) · [实测](results/trpo-occupancy.json)
+
+## A3C 的多步优势和终止条件
+
+运行 `python3 experiments/a3c_rollout.py`，在同一段奖励上比较一步自举、多步自举和终止时的回算，检查每步策略梯度的符号。[推导与验收](../topics/09-rl-robotics/notes/a3c.md) · [实测](results/a3c-rollout.json)

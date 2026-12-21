@@ -1,0 +1,89 @@
+{
+  "source_sha256": "2560c9c4d66d446b2e848758a598f4fef391469c54a796aae93d062217aa334a",
+  "seed": null,
+  "gamma": 0.5,
+  "rewards": [
+    0,
+    1,
+    0
+  ],
+  "values": [
+    0.875,
+    1.25,
+    1.0
+  ],
+  "end_value_if_continuing": 4.0,
+  "prob_action_one": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "sampled_actions": [
+    1,
+    1,
+    1
+  ],
+  "entropy_weight": 0,
+  "cases": {
+    "rollout_limit": {
+      "targets": [
+        1.0,
+        2.0,
+        2.0
+      ],
+      "advantages": [
+        0.125,
+        0.75,
+        1.0
+      ],
+      "logit_gradients": [
+        0.0625,
+        0.375,
+        0.5
+      ]
+    },
+    "terminal": {
+      "targets": [
+        0.5,
+        1.0,
+        0.0
+      ],
+      "advantages": [
+        -0.375,
+        -0.25,
+        -1.0
+      ],
+      "logit_gradients": [
+        -0.1875,
+        -0.125,
+        -0.5
+      ]
+    },
+    "one_step": {
+      "targets": [
+        0.625,
+        1.5,
+        2.0
+      ],
+      "advantages": [
+        -0.25,
+        0.25,
+        1.0
+      ],
+      "logit_gradients": [
+        -0.125,
+        0.125,
+        0.5
+      ]
+    }
+  },
+  "target_gaps": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "max_gap_error": 0.0,
+  "sign_flips": 3,
+  "tolerance": 1e-12,
+  "passed": true
+}

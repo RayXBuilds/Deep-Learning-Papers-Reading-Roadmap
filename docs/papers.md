@@ -28,6 +28,7 @@
 | Nature DQN / 2015，Nature | 同一转移的训练目标何时改变？ | [原文](https://doi.org/10.1038/nature14236) | [精读](../topics/09-rl-robotics/notes/nature-dqn.md)，快照更新周期已验证 |
 | Playing Atari / 2013，NIPS Deep Learning Workshop | 奖励裁剪何时改变最优动作？ | [原文](https://arxiv.org/abs/1312.5602) | [精读](../topics/09-rl-robotics/notes/playing-atari.md)，期望回报排序已验证 |
 | TRPO / 2015，ICML | 平均 KL 很小时，回报为何仍可能下降？ | [会议原文](https://proceedings.mlr.press/v37/schulman15.pdf) | [精读](../topics/09-rl-robotics/notes/trpo.md)，访问分布改变的反例已验证 |
+| A3C / 2016，ICML | 收集满一段轨迹时，末端价值能清零吗？ | [会议原文](https://proceedings.mlr.press/v48/mniha16.pdf) | [精读](../topics/09-rl-robotics/notes/a3c.md)，多步目标与局部梯度已验证 |
 | Dueling Networks / 2015，ICML 2016 | 单个动作的监督如何改变其他估值？ | [会议原文](https://proceedings.mlr.press/v48/wangf16.pdf) | [精读](../topics/09-rl-robotics/notes/dueling-networks.md)，跨动作更新与反例已验证 |
 | DLT / 2013，NIPS | 学习还原图像怎样帮助跟踪？ | [会议原文](https://proceedings.neurips.cc/paper_files/paper/2013/file/dc6a6489640ca02b0d42dabeb8e46bb7-Paper.pdf) | [精读](../topics/11-tracking/notes/dlt.md)，线性去噪对照已验证 |
 | FCNT / 2015，ICCV | 什么时候应改用实例热图定位？ | [会议原文](https://openaccess.thecvf.com/content_iccv_2015/papers/Wang_Visual_Tracking_With_ICCV_2015_paper.pdf) | [精读](../topics/11-tracking/notes/fcnt.md)，分支切换已验证 |
@@ -92,4 +93,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-20；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-21；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

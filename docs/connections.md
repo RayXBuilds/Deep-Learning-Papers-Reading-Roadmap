@@ -155,6 +155,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 ## 强化学习方法中的“优势”
 
+[A3C](../topics/09-rl-robotics/notes/a3c.md) 与 [TRPO](../topics/09-rl-robotics/notes/trpo.md) 可以接续阅读。先用 A3C 的短轨迹计算优势，检查末端价值如何改变动作的更新方向。再看 TRPO，即便给定精确优势，旧策略的状态访问频率仍可能让代理目标高估新策略的回报。
+
 [TRPO](../topics/09-rl-robotics/notes/trpo.md) 与 [Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 可从动作权重对照。TRPO 用旧策略下的期望价值作基线，Dueling 的均值聚合给每个动作相同的权重。即使精确算出旧策略的优势，TRPO 的代理目标仍可能因状态访问频率改变而偏离真实回报。
 
 [Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 与 [DeepSeek-R1](../topics/04-language/notes/deepseek-r1.md) 可作方法对照。前者在同一状态的动作维度上中心化网络输出，再重建 Q 值；后者在同一问题的采样回答组内比较奖励，为策略更新提供相对信号。

@@ -149,3 +149,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [Network Morphism 实测](network-morphism.json)记录两种矩阵分解在 25 个输入上的最大输出误差和相互差异。[输入与推导](../../topics/02-training/notes/network-morphism.md)
 
 [TRPO 实测](trpo-occupancy.json)记录四组候选策略的代理变化、精确折扣回报变化、交互项和 KL 散度。[输入与推导](../../topics/09-rl-robotics/notes/trpo.md)
+
+[A3C 实测](a3c-rollout.json)记录三组回报目标、优势与局部梯度，以及两种末端条件下的目标差。[输入与推导](../../topics/09-rl-robotics/notes/a3c.md)
