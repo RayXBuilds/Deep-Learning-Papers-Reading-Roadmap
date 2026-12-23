@@ -30,6 +30,8 @@
 
 读 [Pointer Networks](../../topics/08-memory/notes/pointer-networks.md) 第 2.3 节对应的推导。先算一组分数的 softmax，再分别求加权上下文和指定行号的交叉熵，比较哪一步需要知道目标行号。
 
+读[原始记忆网络](../../topics/08-memory/notes/memory-networks.md)，只改无关人物的位置，检查两跳检索的答案是否跟着改变。
+
 接着读[端到端记忆网络](../../topics/08-memory/notes/end-to-end-memory-networks.md)，固定两个键，计算第一跳读出的值如何改变第二跳的相对权重。
 
 对照[神经图灵机](../../topics/08-memory/notes/neural-turing-machines.md)，把地址用于写入，分别记录目标行与邻槽在多次写入后的数值。

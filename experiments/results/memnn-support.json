@@ -1,0 +1,97 @@
+{
+  "source_sha256": "059b7142e369e54e7be79e3234cdb35fc87dea5601ed74224a01f4b7ad99db73",
+  "seed": null,
+  "margin": 1,
+  "gold_path": [
+    1,
+    3
+  ],
+  "gold_answer": "east",
+  "cases": [
+    {
+      "first_scores": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "other_room": "east",
+      "path": [
+        1,
+        3
+      ],
+      "answer": "east",
+      "answer_correct": true,
+      "path_correct": true,
+      "losses_with_gold_prefix": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first_scores": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "other_room": "west",
+      "path": [
+        1,
+        3
+      ],
+      "answer": "east",
+      "answer_correct": true,
+      "path_correct": true,
+      "losses_with_gold_prefix": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "first_scores": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "other_room": "east",
+      "path": [
+        2,
+        4
+      ],
+      "answer": "east",
+      "answer_correct": true,
+      "path_correct": false,
+      "losses_with_gold_prefix": [
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "first_scores": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "other_room": "west",
+      "path": [
+        2,
+        4
+      ],
+      "answer": "west",
+      "answer_correct": false,
+      "path_correct": false,
+      "losses_with_gold_prefix": [
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "passed": true
+}

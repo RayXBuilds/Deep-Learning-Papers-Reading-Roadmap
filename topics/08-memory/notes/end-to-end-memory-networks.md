@@ -20,7 +20,7 @@ Sainbayar Sukhbaatar、Arthur Szlam、Jason Weston、Rob Fergus，*End-To-End Me
 
 ## 与其他论文的关系
 
-原始 Memory Networks 在强监督问答配置中用标注的支持事实学习检索。本篇沿用事实槽，把离散选择改为可微的加权读取，用最终答案监督整条计算链。[原始 Memory Networks](https://arxiv.org/abs/1410.3916)
+[原始 Memory Networks](memory-networks.md) 在强监督问答配置中用标注的支持事实学习检索。本篇沿用事实槽，把离散选择改为可微的加权读取，用最终答案监督整条计算链。[原论文](https://arxiv.org/abs/1410.3916)
 
 与 [Pointer Networks](pointer-networks.md) 对照时，可追踪同一组位置权重的去向：指针网络用位置分布预测输出行号，这里的位置分布用于读出内容，预测答案前可以再次查询。与翻译注意力相比，这些查找都能发生在输出同一个答案词之前。
 

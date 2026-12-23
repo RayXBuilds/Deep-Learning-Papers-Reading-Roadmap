@@ -301,3 +301,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## A3C 的多步优势和终止条件
 
 运行 `python3 experiments/a3c_rollout.py`，在同一段奖励上比较一步自举、多步自举和终止时的回算，检查每步策略梯度的符号。[推导与验收](../topics/09-rl-robotics/notes/a3c.md) · [实测](results/a3c-rollout.json)
+
+## Memory Networks 的支持句监督
+
+运行 `python3 experiments/memnn_support.py`，改变一条无关事实，比较两跳检索路径、最终答案和标注前缀下的排序损失。[手算与验收](../topics/08-memory/notes/memory-networks.md) · [实测](results/memnn-support.json)

@@ -181,6 +181,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 [Deep Speech 2](../topics/04-language/notes/deep-speech-2.md) 延续了字符级 CTC。编码器从双向递归改为单向递归加有限前瞻后，可以在句中交付声学分数；输出文字何时稳定还取决于解码。
 
+[原始记忆网络](../topics/08-memory/notes/memory-networks.md) 与[端到端记忆网络](../topics/08-memory/notes/end-to-end-memory-networks.md) 都让第一跳影响第二跳。前者的强监督问答模型为每跳指定支持句，后者通过可微的加权读取从答案损失学习寻址。比较时可分别记录答案和支持句，检查是否有答对但证据选错的样本。
+
 [Pointer Networks](../topics/08-memory/notes/pointer-networks.md) 与[端到端记忆网络](../topics/08-memory/notes/end-to-end-memory-networks.md) 都对输入位置分配概率。前者用输出位置接受监督，后者将位置概率用于读值，更新查询后可再次读取。
 
 [神经图灵机](../topics/08-memory/notes/neural-turing-machines.md)与[端到端记忆网络](../topics/08-memory/notes/end-to-end-memory-networks.md)都能用加权和读槽。前者还可以修改存储值，后者在多跳问答中把读到的内容加进下一次查询。
