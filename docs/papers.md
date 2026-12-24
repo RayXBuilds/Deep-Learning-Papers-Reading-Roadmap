@@ -34,6 +34,7 @@
 | FCNT / 2015，ICCV | 什么时候应改用实例热图定位？ | [会议原文](https://openaccess.thecvf.com/content_iccv_2015/papers/Wang_Visual_Tracking_With_ICCV_2015_paper.pdf) | [精读](../topics/11-tracking/notes/fcnt.md)，分支切换已验证 |
 | C-COT / 2016，ECCV | 如何在不同网格上定位同一目标？ | [原文](https://arxiv.org/abs/1608.03773) | [精读](../topics/11-tracking/notes/c-cot.md)，频域峰值细化已验证 |
 | Neural Turing Machines / 2014，预印本 | 反复软写入如何影响邻槽？ | [原文](https://arxiv.org/abs/1410.5401v2) | [精读](../topics/08-memory/notes/neural-turing-machines.md)，擦除与新增已验证 |
+| RL-NTM / 2015，2016 修订预印本 | 基线提前知道当前动作会怎样改变梯度？ | [原文](https://arxiv.org/abs/1505.00521) | [精读](../topics/08-memory/notes/rl-ntm.md)，四路径枚举与梯度偏差已验证 |
 | Memory Networks / 2014，ICLR 2015 | 答案正确时，支持句也选对了吗？ | [原文](https://arxiv.org/abs/1410.3916) | [精读](../topics/08-memory/notes/memory-networks.md)，两跳路径与排序损失已验证 |
 | End-To-End Memory Networks / 2015，NIPS | 读出的线索如何改变下一跳？ | [原文](https://arxiv.org/abs/1503.08895) | [精读](../topics/08-memory/notes/end-to-end-memory-networks.md)，两跳寻址已验证 |
 | Pointer Networks / 2015，NIPS | 如何让输出类别随输入点数改变？ | [原文](https://arxiv.org/abs/1506.03134) | [精读](../topics/08-memory/notes/pointer-networks.md)，位置概率与损失已验证 |
@@ -94,4 +95,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-23；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护：2026-12-24；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

@@ -1,0 +1,112 @@
+{
+  "source_sha256": "2000c2a46947d7497bac7d5c8b3ea32253000f8a95722339d793ed23426c94ab",
+  "seed": null,
+  "advance_probability": 0.5,
+  "logit_gradient": 0.5,
+  "trajectories": [
+    {
+      "moves": [
+        0,
+        0
+      ],
+      "probability": 0.25,
+      "positions": [
+        0,
+        0
+      ],
+      "rewards": [
+        0,
+        0
+      ],
+      "estimates": {
+        "full": -0.0,
+        "future": -0.0,
+        "history": 0.375,
+        "leaked": 0.375
+      }
+    },
+    {
+      "moves": [
+        0,
+        1
+      ],
+      "probability": 0.25,
+      "positions": [
+        0,
+        1
+      ],
+      "rewards": [
+        0,
+        0
+      ],
+      "estimates": {
+        "full": 0.0,
+        "future": 0.0,
+        "history": 0.375,
+        "leaked": 0.375
+      }
+    },
+    {
+      "moves": [
+        1,
+        0
+      ],
+      "probability": 0.25,
+      "positions": [
+        1,
+        1
+      ],
+      "rewards": [
+        1,
+        0
+      ],
+      "estimates": {
+        "full": 0.0,
+        "future": 0.5,
+        "history": 0.375,
+        "leaked": 0.125
+      }
+    },
+    {
+      "moves": [
+        1,
+        1
+      ],
+      "probability": 0.25,
+      "positions": [
+        1,
+        2
+      ],
+      "rewards": [
+        1,
+        1
+      ],
+      "estimates": {
+        "full": 2.0,
+        "future": 1.5,
+        "history": 0.875,
+        "leaked": 0.625
+      }
+    }
+  ],
+  "moments": {
+    "full": {
+      "mean": 0.5,
+      "variance": 0.75
+    },
+    "future": {
+      "mean": 0.5,
+      "variance": 0.375
+    },
+    "history": {
+      "mean": 0.5,
+      "variance": 0.046875
+    },
+    "leaked": {
+      "mean": 0.375,
+      "variance": 0.03125
+    }
+  },
+  "tolerance": 1e-12,
+  "passed": true
+}

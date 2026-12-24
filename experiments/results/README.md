@@ -153,3 +153,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [A3C 实测](a3c-rollout.json)记录三组回报目标、优势与局部梯度，以及两种末端条件下的目标差。[输入与推导](../../topics/09-rl-robotics/notes/a3c.md)
 
 [记忆网络实测](memnn-support.json)记录四组两跳问答的检索路径、答案与三项排序损失。[输入与推导](../../topics/08-memory/notes/memory-networks.md)
+
+[RL-NTM 实测](rlntm-gradient.json)记录每条路径的动作、位置、奖励、四组梯度及其精确均值和方差。[输入与推导](../../topics/08-memory/notes/rl-ntm.md)
