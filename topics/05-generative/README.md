@@ -2,11 +2,12 @@
 
 [全部专题](../README.md) · [首页](../../README.md) · [年份索引](../../docs/roadmaps/timeline.md)
 
-VAE / GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Flow Matching；艺术资料作为任务分支阅读。
+VAE → DRAW，GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Flow Matching；艺术资料作为任务分支阅读。
 
 ## 中文精读与阅读顺序
 
 - [VAE：为什么重构项之外，还需要变分下界？](notes/vae.md)
+- [DRAW 的注意力窗口读到了什么，写回时又留下了什么？](notes/draw.md)
 - [VAE 输入跳跃：重构误差下降，生成分布一定更好吗？](notes/vae-input-skip.md)
 - [GAN 的判别器如何提供分布学习信号](notes/gan.md)
 - [WGAN：分布正在靠近，损失为何仍不变化？](notes/wgan.md)
@@ -37,13 +38,13 @@ VAE / GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Flow Matchi
 - [Auto-Encoding Variational Bayes](<papers/generative-models/Auto-Encoding%20Variational%20Bayes.pdf>) · [同题精读](notes/vae.md)
 - [Building High-level Features](<papers/generative-models/Building%20High-level%20Features.pdf>)
 - [Conditional Image Generation with](<papers/generative-models/Conditional%20Image%20Generation%20with.pdf>)
-- [DRAW_ A Recurrent Neural Network For Image Generation](<papers/generative-models/DRAW_%20A%20Recurrent%20Neural%20Network%20For%20Image%20Generation.pdf>)
+- [DRAW_ A Recurrent Neural Network For Image Generation](<papers/generative-models/DRAW_%20A%20Recurrent%20Neural%20Network%20For%20Image%20Generation.pdf>) · [同题精读](notes/draw.md)
 - [Generative Adversarial Nets](<papers/generative-models/Generative%20Adversarial%20Nets.pdf>) · [同题精读](notes/gan.md)
 - [Pixel Recurrent Neural Networks](<papers/generative-models/Pixel%20Recurrent%20Neural%20Networks.pdf>)
 - [Unsupervised representation learning with deep convolutional generative adversarial networks](<papers/generative-models/Unsupervised%20representation%20learning%20with%20deep%20convolutional%20generative%20adversarial%20networks.pdf>)
 
 ## 状态与下一步
 
-DRAW、PixelRNN、DCGAN、风格迁移等历史资料尚未全部完成精读。
+DRAW 已补读写窗口实验。下一步可对照 PixelRNN 逐像素生成与 DRAW 反复修改画布的区别。PixelRNN、DCGAN 和风格迁移等馆藏仍待精读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

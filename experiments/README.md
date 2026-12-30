@@ -309,3 +309,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## RL-NTM 的离散读头与梯度基线
 
 运行 `python3 experiments/rlntm_gradient.py`，枚举两次移动的全部路径，对照总回报、未来回报和两种基线，比较梯度偏差与方差。[推导与验收](../topics/08-memory/notes/rl-ntm.md) · [实测](results/rlntm-gradient.json)
+
+## DRAW 的高斯注意力窗口
+
+运行 `python3 experiments/draw_window.py`，用全 1 图检查转置写入，再移动采样中心，观察两种笔画何时能区分。[手算与验收](../topics/05-generative/notes/draw.md) · [实测](results/draw-window.json)

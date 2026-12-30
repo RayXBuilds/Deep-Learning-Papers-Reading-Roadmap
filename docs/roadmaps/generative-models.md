@@ -7,6 +7,7 @@
 | 方法 | 阅读问题 | 状态 |
 |---|---|---|
 | VAE | 为什么用近似后验和变分下界？重参数化把随机性放在哪里？ | [精读](../../topics/05-generative/notes/vae.md) 与高斯目标机制实验 |
+| DRAW | 一次读取丢失的笔画，换个窗口能区分吗？ | [精读](../../topics/05-generative/notes/draw.md) 与 [高斯滤波窗口实验](../../experiments/results/draw-window.json) |
 | VAE 输入跳跃（评价专题） | 重构误差为什么不等于生成质量？ | [精读](../../topics/05-generative/notes/vae-input-skip.md) 与共享密度对照实验 |
 | GAN | 判别器提供什么信号？如何评价训练平衡和样本覆盖？ | [精读](../../topics/05-generative/notes/gan.md) 与有限概率表、生成器梯度实验 |
 | StyleGAN | 风格、噪声与各尺度的合成层怎样连接？ | [精读](../../topics/05-generative/notes/stylegan.md)，FFHQ 结果见原文，未本地训练 |

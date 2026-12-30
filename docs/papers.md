@@ -60,6 +60,7 @@
 | 深度信念网络 / 2006，Neural Computation | 改善隐层先验何时能提高数据似然？ | [原文](https://www.cs.toronto.edu/~hinton/absps/fastnc.pdf) | [精读](../topics/01-foundations/notes/deep-belief-nets.md)，二值先验与下界已验证 |
 | 深度自编码器 / 2006，Science | 一维编码如何还原弯曲的数据？ | [原文](https://www.cs.toronto.edu/~hinton/absps/science.pdf) | [精读](../topics/01-foundations/notes/deep-autoencoder.md)，一维 PCA 与非线性解码对照已验证 |
 | VAE / 2013，ICLR 2014 | 近似后验、变分目标与重参数化 | [原文](https://arxiv.org/abs/1312.6114) | [精读初版](../topics/05-generative/notes/vae.md)；vae_objectives.py |
+| DRAW / 2015，ICML | 写回读取的局部块能恢复原图吗？ | [会议原文](https://proceedings.mlr.press/v37/gregor15.pdf) · [版本](https://arxiv.org/abs/1502.04623) | [精读初版](../topics/05-generative/notes/draw.md)，已验证固定窗口读写，未训练生成模型 |
 | VAE 输入跳跃 / 2026 | 重构坐标与生成评价 | [原文](https://arxiv.org/abs/2610.37456) | [精读初版](../topics/05-generative/notes/vae-input-skip.md)；共享 VAE 机制实验；预印本评审状态未独立核实 |
 | GAN / 2014，NIPS 2014 | 对抗式生成目标与梯度 | [原文](https://arxiv.org/abs/1406.2661) | [精读初版](../topics/05-generative/notes/gan.md)，gan_objective.py，神经网络训练待实现 |
 | WGAN / 2017，ICML 2017 | 运输距离与 critic 约束 | [原文](https://arxiv.org/abs/1701.07875) | [精读初版](../topics/05-generative/notes/wgan.md)，wasserstein_geometry.py，神经网络训练待实现 |

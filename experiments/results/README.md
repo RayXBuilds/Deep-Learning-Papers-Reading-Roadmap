@@ -155,3 +155,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [记忆网络实测](memnn-support.json)记录四组两跳问答的检索路径、答案与三项排序损失。[输入与推导](../../topics/08-memory/notes/memory-networks.md)
 
 [RL-NTM 实测](rlntm-gradient.json)记录每条路径的动作、位置、奖励、四组梯度及其精确均值和方差。[输入与推导](../../topics/08-memory/notes/rl-ntm.md)
+
+[DRAW 窗口实测](draw-window.json)记录归一化高斯权重、写回矩阵和两张图在窗口移动前后的读数。分数以字符串保存。[输入与推导](../../topics/05-generative/notes/draw.md)

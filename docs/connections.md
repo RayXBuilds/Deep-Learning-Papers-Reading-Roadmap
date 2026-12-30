@@ -25,6 +25,7 @@
 | Transformer → [LoRA](../topics/10-transfer/notes/lora.md) | 组件联系 | 选择注意力投影等线性层学习增量；合并要求确定性的线性分支 | 训练态 dropout 或合并后仍开启分支也自动等价 |
 | [深度自编码器](../topics/01-foundations/notes/deep-autoencoder.md) → [初始化与动量](../topics/02-training/notes/initialization-momentum.md) | 训练问题延续 | 在相同重构任务中考察逐层预训练与稀疏随机初始化，比较动量策略 | 训练误差下降足以推断测试误差下降 |
 | [Adam](../topics/02-training/notes/adam.md) → [AdamW](../topics/02-training/notes/adamw.md) | 优化与正则化 | 衰减不进入一阶/二阶矩；比较实现前统一学习率与衰减系数约定 | L2 与解耦衰减总等价，或解耦后衰减量就与学习率无关 |
+| [VAE](../topics/05-generative/notes/vae.md) → [DRAW](../topics/05-generative/notes/draw.md) | 方法延续 | 每步推断潜变量并累加 KL，最后按画布计算重构损失 | 读写矩阵互为转置就能恢复原图 |
 | [VAE](../topics/05-generative/notes/vae.md) ↔ [DDPM](../topics/05-generative/notes/ddpm.md) | 概率建模对照 | 学习近似后验与固定前向加噪链的变分目标对照 | DDPM 只是给 VAE 更换编码器 |
 | [VAE](../topics/05-generative/notes/vae.md) → [输入跳跃](../topics/05-generative/notes/vae-input-skip.md) | 评价问题延续 | 先写出归一化似然，再区分重构坐标与生成分布 | MSE 降低必然改善生成质量 |
 | Adam → [输入跳跃](../topics/05-generative/notes/vae-input-skip.md) | 优化联系 | 等价参数表示可能具有不同更新轨迹；训练部分未本地验证 | 分布等价就保证重新训练结果相同 |
