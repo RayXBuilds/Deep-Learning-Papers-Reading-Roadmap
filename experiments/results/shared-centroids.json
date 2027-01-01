@@ -1,0 +1,118 @@
+{
+  "source_sha256": "c0a8ce1fcc4b5427cb093ee7a31b6ffbeaad89babaa0219b061ef1ddb63c771a",
+  "seed": null,
+  "indices": [
+    0,
+    0,
+    null,
+    0,
+    1
+  ],
+  "centers": [
+    1.0,
+    -2.0
+  ],
+  "target": 0,
+  "learning_rate": 0.125,
+  "difference_step": 0.000244140625,
+  "tolerance": 1e-10,
+  "cases": {
+    "unequal_counts": {
+      "inputs": [
+        2,
+        -1,
+        100,
+        2,
+        1
+      ],
+      "contributions": [
+        [
+          2.0,
+          -1.0,
+          2.0
+        ],
+        [
+          1.0
+        ]
+      ],
+      "central_difference": [
+        3.0,
+        1.0
+      ],
+      "initial_loss": 0.5,
+      "sum": {
+        "gradient": [
+          3.0,
+          1.0
+        ],
+        "max_abs_error": 0.0,
+        "updated": [
+          0.625,
+          -2.125
+        ],
+        "loss": 0.03125
+      },
+      "mean": {
+        "gradient": [
+          1.0,
+          1.0
+        ],
+        "max_abs_error": 2.0,
+        "updated": [
+          0.875,
+          -2.125
+        ],
+        "loss": 0.125
+      }
+    },
+    "cancellation": {
+      "inputs": [
+        2,
+        -1,
+        100,
+        -1,
+        1
+      ],
+      "contributions": [
+        [
+          -4.0,
+          2.0,
+          2.0
+        ],
+        [
+          -2.0
+        ]
+      ],
+      "central_difference": [
+        0.0,
+        -2.0
+      ],
+      "initial_loss": 2.0,
+      "sum": {
+        "gradient": [
+          0.0,
+          -2.0
+        ],
+        "max_abs_error": 0.0,
+        "updated": [
+          1.0,
+          -1.75
+        ],
+        "loss": 1.53125
+      },
+      "mean": {
+        "gradient": [
+          0.0,
+          -2.0
+        ],
+        "max_abs_error": 0.0,
+        "updated": [
+          1.0,
+          -1.75
+        ],
+        "loss": 1.53125
+      }
+    }
+  },
+  "passed": true
+}

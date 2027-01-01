@@ -313,3 +313,35 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## DRAW 的高斯注意力窗口
 
 运行 `python3 experiments/draw_window.py`，用全 1 图检查转置写入，再移动采样中心，观察两种笔画何时能区分。[手算与验收](../topics/05-generative/notes/draw.md) · [实测](results/draw-window.json)
+
+## Actor-Mimic 的动作概率与特征迁移
+
+运行 `python3 experiments/actor_mimic.py`，在动作分布相同的条件下拟合两组线性映射，再检查留出样本的特征恢复误差。[推导与验收](../topics/10-transfer/notes/actor-mimic.md) · [实测](results/actor-mimic.json)
+
+## Deep Compression 的共享权重微调
+
+运行 `python3 experiments/shared_centroids.py`，固定稀疏连接和码本编号，用中心差分对照梯度求和与取平均，观察同组梯度何时抵消。[推导与验收](../topics/02-training/notes/deep-compression.md) · [实测](results/shared-centroids.json)
+
+## 神经风格迁移的通道共现
+
+运行 `python3 experiments/style_gram.py`，穷举四个位置的排列，比较同步移动和单通道移动对内容损失、Gram 风格损失的影响。[手算与边界](../topics/05-generative/notes/neural-style.md) · [实测](results/style-gram.json)
+
+## SqueezeNet 的参数预算
+
+运行 `python3 experiments/fire_budget.py` 核对表 1，改变 fire2 的投影宽度和空间边长，比较参数与乘加次数。[推导与验收](../topics/02-training/notes/squeezenet.md) · [实测](results/fire-budget.json)
+
+## 初代 YOLO 的单格分类输出
+
+运行 `python3 experiments/yolo_cell.py`，比较每格两框和三框的首选类别组合，控制类别向量的共享方式。[手算与验收](../topics/06-detection-segmentation/notes/yolo-v1.md) · [实测](results/yolo-cell.json)
+
+## DDPG 的动作斜率
+
+运行 `python3 experiments/ddpg_slope.py`，比较三个回放点上完全吻合的价值函数，检查策略更新前后的预测与真实收益。[推导与验收](../topics/09-rl-robotics/notes/ddpg.md) · [实测](results/ddpg-slope.json)
+
+## PixelRNN 的 RGB 掩码
+
+运行 `python3 experiments/pixelrnn_masks.py`，逐项跟踪输入到输出的连接，再枚举二值 RGB 小图，比较 AB、AA、BB 三组分数总和。[推导与验收](../topics/05-generative/notes/pixelrnn.md) · [实测](results/pixelrnn-masks.json)
+
+## DCGAN 转置卷积的覆盖与响应
+
+运行 `python3 experiments/dcgan_overlap.py`，固定全 1 输入，比较两种核宽以及权重总和相同的两组卷积核。[手算与验收](../topics/05-generative/notes/dcgan.md) · [实测](results/dcgan-overlap.json)

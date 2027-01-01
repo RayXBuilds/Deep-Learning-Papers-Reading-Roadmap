@@ -1,0 +1,47 @@
+{
+  "source_sha256": "a630dfcb64210d5e199db1df5b1e00c503e9d1204516fd56f97b97e92c039190",
+  "seed": null,
+  "replay": [
+    -1,
+    0,
+    1
+  ],
+  "initial_action": 0,
+  "learning_rate": 0.25,
+  "rows": [
+    {
+      "k": 0,
+      "replay_mse": 0.0,
+      "gradient": 1,
+      "next_action": 0.25,
+      "critic_gain": 0.1875,
+      "reward_gain": 0.1875
+    },
+    {
+      "k": 1,
+      "replay_mse": 0.0,
+      "gradient": 0,
+      "next_action": 0.0,
+      "critic_gain": 0.0,
+      "reward_gain": 0.0
+    },
+    {
+      "k": 2,
+      "replay_mse": 0.0,
+      "gradient": -1,
+      "next_action": -0.25,
+      "critic_gain": 0.15625,
+      "reward_gain": -0.3125
+    }
+  ],
+  "extra_action": 0.5,
+  "augmented": {
+    "k": 2,
+    "replay_mse": 0.140625,
+    "gradient": -1,
+    "next_action": -0.25,
+    "critic_gain": 0.15625,
+    "reward_gain": -0.3125
+  },
+  "passed": true
+}

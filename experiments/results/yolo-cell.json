@@ -1,0 +1,54 @@
+{
+  "source_sha256": "d8a8b063568193fdf7ed1262188b082549ff1e1da3648fe5c8acbc218d089c8a",
+  "seed": null,
+  "confidences": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "vectors": [
+    [
+      0.75,
+      0.25
+    ],
+    [
+      0.25,
+      0.75
+    ]
+  ],
+  "cases": [
+    {
+      "boxes": 2,
+      "voc_outputs": 1470,
+      "shared": {
+        "AA": 9,
+        "BB": 9
+      },
+      "independent": {
+        "AA": 9,
+        "AB": 9,
+        "BA": 9,
+        "BB": 9
+      }
+    },
+    {
+      "boxes": 3,
+      "voc_outputs": 1715,
+      "shared": {
+        "AAA": 27,
+        "BBB": 27
+      },
+      "independent": {
+        "AAA": 27,
+        "AAB": 27,
+        "ABA": 27,
+        "ABB": 27,
+        "BAA": 27,
+        "BAB": 27,
+        "BBA": 27,
+        "BBB": 27
+      }
+    }
+  ],
+  "passed": true
+}

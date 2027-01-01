@@ -8,8 +8,11 @@
 |---|---|---|
 | VAE | 为什么用近似后验和变分下界？重参数化把随机性放在哪里？ | [精读](../../topics/05-generative/notes/vae.md) 与高斯目标机制实验 |
 | DRAW | 一次读取丢失的笔画，换个窗口能区分吗？ | [精读](../../topics/05-generative/notes/draw.md) 与 [高斯滤波窗口实验](../../experiments/results/draw-window.json) |
+| PixelRNN | 为什么首层与后续层使用不同掩码？ | [精读](../../topics/05-generative/notes/pixelrnn.md) 与 [4,096 张二值 RGB 图的穷举](../../experiments/results/pixelrnn-masks.json) |
 | VAE 输入跳跃（评价专题） | 重构误差为什么不等于生成质量？ | [精读](../../topics/05-generative/notes/vae-input-skip.md) 与共享密度对照实验 |
 | GAN | 判别器提供什么信号？如何评价训练平衡和样本覆盖？ | [精读](../../topics/05-generative/notes/gan.md) 与有限概率表、生成器梯度实验 |
+| 神经风格迁移 | 为什么移动纹理后仍能匹配画作的统计量？ | [精读](../../topics/05-generative/notes/neural-style.md) 与 [Gram 矩阵排列实验](../../experiments/results/style-gram.json) |
+| DCGAN | 生成器如何上采样？判别器的特征能否迁移？ | [精读](../../topics/05-generative/notes/dcgan.md) 与 [转置卷积覆盖实验](../../experiments/results/dcgan-overlap.json) |
 | StyleGAN | 风格、噪声与各尺度的合成层怎样连接？ | [精读](../../topics/05-generative/notes/stylegan.md)，FFHQ 结果见原文，未本地训练 |
 | WGAN | 分布靠近时距离如何变化？critic 容量与尺度怎样影响估计？ | [精读](../../topics/05-generative/notes/wgan.md) 与一维运输机制实验 |
 | EBGAN | 能量、间隔和表示方向分别提供什么约束？ | [精读](../../topics/05-generative/notes/ebgan.md) 与有限分布、PT 机制实验 |

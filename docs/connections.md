@@ -26,12 +26,14 @@
 | [深度自编码器](../topics/01-foundations/notes/deep-autoencoder.md) → [初始化与动量](../topics/02-training/notes/initialization-momentum.md) | 训练问题延续 | 在相同重构任务中考察逐层预训练与稀疏随机初始化，比较动量策略 | 训练误差下降足以推断测试误差下降 |
 | [Adam](../topics/02-training/notes/adam.md) → [AdamW](../topics/02-training/notes/adamw.md) | 优化与正则化 | 衰减不进入一阶/二阶矩；比较实现前统一学习率与衰减系数约定 | L2 与解耦衰减总等价，或解耦后衰减量就与学习率无关 |
 | [VAE](../topics/05-generative/notes/vae.md) → [DRAW](../topics/05-generative/notes/draw.md) | 方法延续 | 每步推断潜变量并累加 KL，最后按画布计算重构损失 | 读写矩阵互为转置就能恢复原图 |
+| [DRAW](../topics/05-generative/notes/draw.md) ↔ [PixelRNN](../topics/05-generative/notes/pixelrnn.md) | 生成过程对照 | DRAW 逐步修改画布，PixelRNN 逐项采样并把已确定的颜色留给后续条件分布 | 两者的时间步都对应一个像素 |
 | [VAE](../topics/05-generative/notes/vae.md) ↔ [DDPM](../topics/05-generative/notes/ddpm.md) | 概率建模对照 | 学习近似后验与固定前向加噪链的变分目标对照 | DDPM 只是给 VAE 更换编码器 |
 | [VAE](../topics/05-generative/notes/vae.md) → [输入跳跃](../topics/05-generative/notes/vae-input-skip.md) | 评价问题延续 | 先写出归一化似然，再区分重构坐标与生成分布 | MSE 降低必然改善生成质量 |
 | Adam → [输入跳跃](../topics/05-generative/notes/vae-input-skip.md) | 优化联系 | 等价参数表示可能具有不同更新轨迹；训练部分未本地验证 | 分布等价就保证重新训练结果相同 |
 | [GAN](../topics/05-generative/notes/gan.md) → [EBGAN](../topics/05-generative/notes/ebgan.md) | 目标与组件变化 | 自编码重构能量与间隔目标，重新解释两方更新 | 单方最优就保证联合均衡 |
 | [WGAN](../topics/05-generative/notes/wgan.md) ↔ [EBGAN](../topics/05-generative/notes/ebgan.md) | 方法对照 | Lipschitz critic 对照非负能量与间隔 | 实值输出就意味着相同距离或约束 |
 | [VAE](../topics/05-generative/notes/vae.md) ↔ [EBGAN](../topics/05-generative/notes/ebgan.md) | 组件联系 | 编码器和解码器分别服务于变分目标与对抗能量 | 共用自编码结构就具有相同概率解释 |
+| [GAN](../topics/05-generative/notes/gan.md) → [DCGAN](../topics/05-generative/notes/dcgan.md) | 架构延续 | 分开检查生成器上采样与判别器的特征迁移 | 线性分类表现能直接衡量生成图像的质量 |
 | [GAN](../topics/05-generative/notes/gan.md) → [WGAN](../topics/05-generative/notes/wgan.md) | 问题延续 | 从 JS 对照运输距离，明确 critic 的函数约束、容量和优化程度 | 任意 critic 差值就是精确运输距离 |
 | [GAN](../topics/05-generative/notes/gan.md) ↔ [DDPM](../topics/05-generative/notes/ddpm.md) | 生成目标对照 | 学习中的判别器提供梯度，对照已知加噪过程构造的监督 | 局部梯度大小能决定完整训练的优劣 |
 | [VAE](../topics/05-generative/notes/vae.md) ↔ [GAN](../topics/05-generative/notes/gan.md) | 目标与评价对照 | ELBO 与对抗目标分别分析，区分密度评价、质量与覆盖 | 恒定判别器输出 1/2 就证明分布匹配 |
@@ -50,6 +52,7 @@ VAE / CLIP → [DualCast](../topics/05-generative/notes/dualcast.md) 属于组�
 | [ELMo](../topics/04-language/notes/elmo.md) ↔ [GPT-1](../topics/04-language/notes/gpt-1.md) | 迁移接口对照。前者把不同层的前后向状态作为下游特征，后者将标签梯度传回单向主干。 |
 | [Transformer](../topics/04-language/notes/transformer.md) → [Transformer-XL](../topics/04-language/notes/transformer-xl.md) → [XLNet](../topics/04-language/notes/xlnet.md) | 组件承接。先在键值端接入带相对距离的段缓存，再通过双流分别处理可见内容和待预测位置。 |
 | [BERT](../topics/04-language/notes/bert.md) ↔ [XLNet](../topics/04-language/notes/xlnet.md) ↔ [T5](../topics/04-language/notes/t5.md) | 目标对照。分别在受扰动输入上分类、沿排列条件分解词概率、从缺段输入生成带哨兵的标签。 |
+| [VGG](../topics/03-vision/notes/vgg.md) → [神经风格迁移](../topics/05-generative/notes/neural-style.md) ↔ [StyleGAN](../topics/05-generative/notes/stylegan.md) | 组件联系与方法对照。Gatys 等人复用 VGG 分类特征，以画作的通道内积约束待优化的像素。初代 StyleGAN 用潜码控制生成器各层的缩放与平移。 |
 | [GAN](../topics/05-generative/notes/gan.md) → [StyleGAN](../topics/05-generative/notes/stylegan.md) | 保留对抗学习，用中间潜码逐层调节通道统计，另设局部噪声入口。 |
 
 ## 关系概览
@@ -110,8 +113,10 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 | 对读 | 关系与可观察的区别 |
 |---|---|
 | [ResNet](../topics/03-vision/notes/resnet.md) 与 [DenseNet](../topics/03-vision/notes/densenet.md) | 块内传递方式的对照。残差相加保持同宽，稠密拼接让后层卷积按来源通道取值。 |
+| [GoogLeNet](../topics/03-vision/notes/googlenet.md) 与 [SqueezeNet](../topics/02-training/notes/squeezenet.md) | 组件对照。Inception 在不同分支内分别降维，Fire 的两条扩展分支共享同一份通道投影。 |
 | DenseNet 与 [MobileNet v1](../topics/03-vision/notes/mobilenet-v1.md) | 同为分类骨干。前者的瓶颈投影限制后续卷积宽度，后者的逐点卷积混合逐通道滤波的结果。 |
 | [R-CNN](../topics/06-detection-segmentation/notes/r-cnn.md) 与 Faster R-CNN | 问题延续。前者对外部候选逐框提取卷积特征，后者用共享特征生成候选并进行检测。 |
+| [初代 YOLO](../topics/06-detection-segmentation/notes/yolo-v1.md) 与 [SSD](../topics/06-detection-segmentation/notes/ssd.md) | 检测头对照。初代 YOLO 的同格预测框共享一组类别分量，SSD 为每个默认框分配分类输出。可固定空间位置，比较多加一个框时的输出维度。 |
 | [Faster R-CNN](../topics/06-detection-segmentation/notes/faster-rcnn.md) 与 [SSD](../topics/06-detection-segmentation/notes/ssd.md) | 都用相对参考框的回归；RPN 的物体性分数用于选候选，SSD 的类别分数直接参与最终筛选。 |
 | ResNet、Faster R-CNN 与 [FPN](../topics/06-detection-segmentation/notes/fpn.md) | 组件组合。骨干提供 C2–C5；FPN 融合跨层特征；RPN 和区域分类器消费不同尺度。 |
 | [DeepLab](../topics/06-detection-segmentation/notes/deeplab-v2.md) 与 FCN | 问题延续。FCN 融合浅层和深层分数，DeepLab 取消部分下采样并扩大后续卷积的采样间隔。 |
@@ -130,6 +135,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 | [Transformer](../topics/04-language/notes/transformer.md) → [GPT-3](../topics/04-language/notes/gpt-3.md) | 因果解码器扩展到多个模型规模，以前缀示例传入任务 | 同一权重增加示例与同一提示扩大模型分别控制了什么？ |
 
 ## 从基础组件到训练与适配
+
+[Deep Compression](../topics/02-training/notes/deep-compression.md) 与 [Net2Net](../topics/02-training/notes/net2net.md) 可以从参数更新对照。前者让多个位置共用一个中心，反向传播时要把这些位置的梯度相加。后者扩宽时复制单元并分摊出边权重，副本随后可以分别训练。判断一次更新会改变哪些连接，先看它们是否始终引用同一个参数。
 
 - **预算与实现**。[Chinchilla](../topics/04-language/notes/chinchilla.md) 固定总 FLOPs 比较模型规模；[FlashAttention](../topics/02-training/notes/flashattention.md) 固定 Transformer 的注意力输出，改变中间张量读写。同一训练预算映射到耗时还取决于算子和硬件。
 - **表示与条件**。[LDM](../topics/05-generative/notes/latent-diffusion.md) 将 [DDPM](../topics/05-generative/notes/ddpm.md) 的加噪目标移至压缩网格，并用交叉注意力从文本读取条件。
@@ -162,6 +169,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 [Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 与 [DeepSeek-R1](../topics/04-language/notes/deepseek-r1.md) 可作方法对照。前者在同一状态的动作维度上中心化网络输出，再重建 Q 值；后者在同一问题的采样回答组内比较奖励，为策略更新提供相对信号。
 
+[Nature DQN](../topics/09-rl-robotics/notes/nature-dqn.md) 与 [DDPG](../topics/09-rl-robotics/notes/ddpg.md) 共享回放和目标网络。DDPG 用目标策略给出连续动作，在线策略更新还要读取当前价值网络对动作的导数。可将这条梯度路径与 A3C 的对数概率梯度对照。
+
 ## 学生从教师得到什么信息
 
 [Network Morphism](../topics/02-training/notes/network-morphism.md) 延续 [Net2Net](../topics/02-training/notes/net2net.md) 加深网络时如何继承原函数的问题。对 tanh，重复激活会改变数值。先将原矩阵分解为两个因子，再将中间激活初始化为恒等映射，就能保留原输出。中间激活发生变化后，因子的尺度也会影响预测。
@@ -169,6 +178,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 [Net2Net](../topics/02-training/notes/net2net.md) 与[经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md)可作方法对照。若能给新旧单元建立对应关系，扩宽时直接分摊出边权重就能保留教师的预测函数。蒸馏通过样本传递输出分布，不要求单元一一对应。两者都不能仅凭当前预测相同就断言下一步更新也相同。
 
 [经典知识蒸馏](../topics/10-transfer/notes/knowledge-distillation.md) 与 [DeepSeek-R1](../topics/04-language/notes/deepseek-r1.md) 构成监督方式对照。前者匹配分类器给出的整个类别分布，后者的小模型在教师生成的轨迹上做监督学习。只有前一种输入直接给出未被选中类别的相对概率。
+
+[Actor-Mimic](../topics/10-transfer/notes/actor-mimic.md) 与 [Policy Distillation](../topics/10-transfer/notes/policy-distillation.md) 可对照监督内容。动作价值中的共同偏移会被 softmax 消去，若新任务依赖这部分信息，单看动作概率就无法判断迁移是否有用。Actor-Mimic 增加从学生特征到各专家特征的映射，给保留这部分信息提供训练信号。
 
 [Policy Distillation](../topics/10-transfer/notes/policy-distillation.md) 接续上述软目标构造，用教师动作价值形成目标分布。结合 [Dueling Networks](../topics/09-rl-robotics/notes/dueling-networks.md) 可验证：同一状态中所有动作共享的价值偏移会在教师 softmax 中抵消，动作差距与温度的比值决定赔率。
 

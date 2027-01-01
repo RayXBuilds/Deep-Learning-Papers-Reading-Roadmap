@@ -1,0 +1,126 @@
+{
+  "source_sha256": "2c906d06e44e4a948f79598fe9feabc1074e3828c561f6640b635751714f20d5",
+  "seed": null,
+  "input": "5x5 ones",
+  "stride": 2,
+  "padding": 1,
+  "crop": "[2:6, 2:6]",
+  "uniform4": {
+    "kernel": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "kernel_sum": 16,
+    "side": 10,
+    "corner": 1,
+    "phase": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "periodic": true
+  },
+  "uniform3": {
+    "kernel": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "kernel_sum": 9,
+    "side": 9,
+    "corner": 1,
+    "phase": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "periodic": true
+  },
+  "changed4": {
+    "kernel": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "kernel_sum": 16,
+    "side": 10,
+    "corner": 2,
+    "phase": [
+      [
+        5,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "periodic": true
+  },
+  "passed": true
+}

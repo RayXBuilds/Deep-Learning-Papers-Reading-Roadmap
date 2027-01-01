@@ -23,11 +23,13 @@
 | 深层循环网络语音识别 / 2013，ICASSP | 无逐帧标签如何计算音素串概率？ | [原文](https://arxiv.org/abs/1303.5778) | [精读](../topics/04-language/notes/deep-rnn-speech.md)，CTC 路径求和已验证 |
 | Progressive Neural Networks / 2016，预印本 | 冻结旧列何时有助于新任务？ | [原文](https://arxiv.org/abs/1606.04671) | [精读](../topics/10-transfer/notes/progressive-networks.md)，横向连接的线性对照已验证 |
 | Matching Networks / 2016，NIPS | 最近邻与类别预测何时不同？ | [原文](https://arxiv.org/abs/1606.04080) | [精读](../topics/10-transfer/notes/matching-networks.md)，标签概率汇总已验证 |
+| Actor-Mimic / 2015，ICLR 2016 | 动作分布相同时，专家特征还能恢复吗？ | [原文](https://arxiv.org/abs/1511.06342) | [精读](../topics/10-transfer/notes/actor-mimic.md)，冻结特征的线性读出已验证 |
 | Policy Distillation / 2015，ICLR 2016 | 更常选中教师动作时，回报会怎样？ | [原文](https://arxiv.org/abs/1511.06295) | [精读](../topics/10-transfer/notes/policy-distillation.md)，单步决策对照已验证 |
 | Knowledge Distillation / 2014 workshop，2015 预印本 | 同一首选类如何产生不同训练信号？ | [原文](https://arxiv.org/abs/1503.02531) | [精读](../topics/10-transfer/notes/knowledge-distillation.md)，温度梯度与高温极限已验证 |
 | Nature DQN / 2015，Nature | 同一转移的训练目标何时改变？ | [原文](https://doi.org/10.1038/nature14236) | [精读](../topics/09-rl-robotics/notes/nature-dqn.md)，快照更新周期已验证 |
 | Playing Atari / 2013，NIPS Deep Learning Workshop | 奖励裁剪何时改变最优动作？ | [原文](https://arxiv.org/abs/1312.5602) | [精读](../topics/09-rl-robotics/notes/playing-atari.md)，期望回报排序已验证 |
 | TRPO / 2015，ICML | 平均 KL 很小时，回报为何仍可能下降？ | [会议原文](https://proceedings.mlr.press/v37/schulman15.pdf) | [精读](../topics/09-rl-robotics/notes/trpo.md)，访问分布改变的反例已验证 |
+| DDPG / 2015，ICLR 2016 | 回放误差为零能保证动作更新正确吗？ | [原文](https://arxiv.org/abs/1509.02971) | [精读初版](../topics/09-rl-robotics/notes/ddpg.md)，动作斜率反例已验证，未训练控制器 |
 | A3C / 2016，ICML | 收集满一段轨迹时，末端价值能清零吗？ | [会议原文](https://proceedings.mlr.press/v48/mniha16.pdf) | [精读](../topics/09-rl-robotics/notes/a3c.md)，多步目标与局部梯度已验证 |
 | Dueling Networks / 2015，ICML 2016 | 单个动作的监督如何改变其他估值？ | [会议原文](https://proceedings.mlr.press/v48/wangf16.pdf) | [精读](../topics/09-rl-robotics/notes/dueling-networks.md)，跨动作更新与反例已验证 |
 | DLT / 2013，NIPS | 学习还原图像怎样帮助跟踪？ | [会议原文](https://proceedings.neurips.cc/paper_files/paper/2013/file/dc6a6489640ca02b0d42dabeb8e46bb7-Paper.pdf) | [精读](../topics/11-tracking/notes/dlt.md)，线性去噪对照已验证 |
@@ -44,9 +46,11 @@
 | U-Net / 2015，MICCAI 2015 | 跳接裁剪与相邻细胞边界 | [原文](https://arxiv.org/abs/1505.04597) | [精读初版](../topics/06-detection-segmentation/notes/u-net.md)，分割实验未运行 |
 | R-CNN / 2013，CVPR 2014 | 一个框怎样在微调和 SVM 训练中得到不同标签？ | [原文](https://arxiv.org/abs/1311.2524) | [精读](../topics/06-detection-segmentation/notes/r-cnn.md)，标签边界已验证 |
 | Faster R-CNN / 2015，NIPS 2015 | 共享特征上的候选框生成 | [原文](https://arxiv.org/abs/1506.01497) | [精读初版](../topics/06-detection-segmentation/notes/faster-rcnn.md)，RPN 未验证 |
+| You Only Look Once / 2015，CVPR 2016 | 同格多框能分别选择不同类别吗？ | [原文](https://arxiv.org/abs/1506.02640) · [会议版](https://doi.org/10.1109/CVPR.2016.91) | [精读初版](../topics/06-detection-segmentation/notes/yolo-v1.md)，单格分数已验证，未训练检测器 |
 | SSD / 2015，ECCV 2016 | 直接分类、多层铺框与难负例 | [原文](https://arxiv.org/abs/1512.02325) | [精读初版](../topics/06-detection-segmentation/notes/ssd.md)，检测实验未运行 |
 | DenseNet / 2016，CVPR 2017 | 块内拼接、增长率与特征复用 | [原文](https://arxiv.org/abs/1608.06993) | [精读初版](../topics/03-vision/notes/densenet.md)，通道消融未运行 |
 | FPN / 2016，CVPR 2017 | 金字塔融合与区域选层 | [原文](https://arxiv.org/abs/1612.03144) | [精读初版](../topics/06-detection-segmentation/notes/fpn.md)，RoI 路由已验证 |
+| SqueezeNet / 2016，预印本 | 投影层多宽时不再节省参数？ | [原文 v4](https://arxiv.org/abs/1602.07360v4) | [精读初版](../topics/02-training/notes/squeezenet.md)，已验证参数和卷积乘加计数，未测硬件延迟 |
 | MobileNet v1 / 2017，arXiv 技术报告 | 空间滤波与逐点混合 | [原文](https://arxiv.org/abs/1704.04861) | [精读初版](../topics/03-vision/notes/mobilenet-v1.md)，线性卷积核分解已验证 |
 | ResNet / 2015，CVPR 2016 | 深度增加后的训练退化 | [原文](https://arxiv.org/abs/1512.03385) | [精读初版](../topics/03-vision/notes/resnet.md)；residual 与 residual_gate.py（加法后激活/抵消补充） |
 | BatchNorm / 2015 | 跨样本统计与训练/推理 | [原文](https://arxiv.org/abs/1502.03167) | [精读初版](../topics/02-training/notes/batch-normalization.md)；normalization 与 bn_jacobian.py（统计量求导/冻结对照） |
@@ -61,8 +65,10 @@
 | 深度自编码器 / 2006，Science | 一维编码如何还原弯曲的数据？ | [原文](https://www.cs.toronto.edu/~hinton/absps/science.pdf) | [精读](../topics/01-foundations/notes/deep-autoencoder.md)，一维 PCA 与非线性解码对照已验证 |
 | VAE / 2013，ICLR 2014 | 近似后验、变分目标与重参数化 | [原文](https://arxiv.org/abs/1312.6114) | [精读初版](../topics/05-generative/notes/vae.md)；vae_objectives.py |
 | DRAW / 2015，ICML | 写回读取的局部块能恢复原图吗？ | [会议原文](https://proceedings.mlr.press/v37/gregor15.pdf) · [版本](https://arxiv.org/abs/1502.04623) | [精读初版](../topics/05-generative/notes/draw.md)，已验证固定窗口读写，未训练生成模型 |
+| Pixel Recurrent Neural Networks / 2016，ICML | 怎样避免在预测 RGB 分量时看见答案？ | [会议原文](https://proceedings.mlr.press/v48/oord16.pdf) · [版本](https://arxiv.org/abs/1601.06759) | [精读初版](../topics/05-generative/notes/pixelrnn.md)，已验证掩码与联合归一化，未训练网络 |
 | VAE 输入跳跃 / 2026 | 重构坐标与生成评价 | [原文](https://arxiv.org/abs/2610.37456) | [精读初版](../topics/05-generative/notes/vae-input-skip.md)；共享 VAE 机制实验；预印本评审状态未独立核实 |
 | GAN / 2014，NIPS 2014 | 对抗式生成目标与梯度 | [原文](https://arxiv.org/abs/1406.2661) | [精读初版](../topics/05-generative/notes/gan.md)，gan_objective.py，神经网络训练待实现 |
+| DCGAN / 2015，ICLR 2016 | 转置卷积覆盖次数相同，输出一定均匀吗？ | [原文](https://arxiv.org/abs/1511.06434) · [作者代码](https://github.com/soumith/dcgan.torch) | [精读初版](../topics/05-generative/notes/dcgan.md)，已验证上采样覆盖与加权响应，未训练网络 |
 | WGAN / 2017，ICML 2017 | 运输距离与 critic 约束 | [原文](https://arxiv.org/abs/1701.07875) | [精读初版](../topics/05-generative/notes/wgan.md)，wasserstein_geometry.py，神经网络训练待实现 |
 | EBGAN / 2016，ICLR 2017 | 自编码能量、间隔与表示方向 | [原文](https://arxiv.org/abs/1609.03126) | [精读初版](../topics/05-generative/notes/ebgan.md)，ebgan_energy.py 与 ebgan_dimension.py，含 PT 维数下界，神经网络训练待实现 |
 | DDPM / 2020 | 加噪与噪声预测 | [原文](https://arxiv.org/abs/2006.11239) | [精读初版](../topics/05-generative/notes/ddpm.md)；diffusion |
@@ -82,9 +88,11 @@
 | Transformer-XL / 2019，ACL | 分段计算怎样保留上段的语言线索？ | [原文](https://aclanthology.org/P19-1285.pdf) | [精读初版](../topics/04-language/notes/transformer-xl.md)，未运行段级递归实验 |
 | XLNet / 2019，NeurIPS | 打乱预测顺序，怎样保留词序又防止偷看答案？ | [原文](https://papers.neurips.cc/paper/8812-xlnet-generalized-autoregressive-pretraining-for-language-understanding.pdf) | [精读初版](../topics/04-language/notes/xlnet.md)，已验证排列可见性 |
 | T5 / 2019，JMLR 2020 | 一段缺失文本如何变成可生成的标签？ | [原文](https://www.jmlr.org/papers/volume21/20-074/20-074.pdf) | [精读初版](../topics/04-language/notes/t5.md)，已验证片段去噪序列 |
+| A Neural Algorithm of Artistic Style / 2015，CVPR 2016 改题发表 | 特征换了位置，Gram 矩阵还看得出吗？ | [预印本](https://arxiv.org/abs/1508.06576) · [会议版](https://www.cv-foundation.org/openaccess/content_cvpr_2016/html/Gatys_Image_Style_Transfer_CVPR_2016_paper.html) | [精读初版](../topics/05-generative/notes/neural-style.md)，已验证单层特征排列，未合成图像 |
 | StyleGAN / 2018，CVPR 2019 | 姿态与发丝为何能从不同入口控制？ | [原文](https://arxiv.org/html/1812.04948) | [精读初版](../topics/05-generative/notes/stylegan.md)，未运行生成器 |
 | Latent Diffusion / 2021，CVPR 2022 | 压缩倍率与潜空间去噪 | [原文](https://arxiv.org/abs/2112.10752) | [精读](../topics/05-generative/notes/latent-diffusion.md)，模型未运行 |
 | Chinchilla / 2022 | 等 FLOPs 预算中的参数与 token | [原文](https://arxiv.org/abs/2203.15556) | [精读](../topics/04-language/notes/chinchilla.md)，预训练未运行 |
+| Deep Compression / 2015，ICLR 2016 | 多个连接共享一个值时怎样更新？ | [原文](https://arxiv.org/abs/1510.00149) | [精读](../topics/02-training/notes/deep-compression.md)，共享梯度求和与抵消已验证 |
 | FlashAttention / 2022 | 跨块 softmax 与精确注意力 | [原文](https://arxiv.org/abs/2205.14135) | [精读](../topics/02-training/notes/flashattention.md)，行归约已验证 |
 | InstructGPT / 2022 | 示范、成对奖励与 KL 正则 | [原文](https://arxiv.org/abs/2203.02155) | [精读](../topics/04-language/notes/instructgpt.md)，PPO 未运行 |
 | DPO / 2023 | 由策略相对参考分布的赔率还原偏好 | [原文](https://arxiv.org/abs/2305.18290) | [精读](../topics/04-language/notes/dpo.md)，概率恒等式已验证 |
@@ -96,4 +104,4 @@
 | LLaDA / 2025 | 从整段空白怎样得到一条有依赖的文本序列？ | [原文](https://arxiv.org/abs/2502.09992v3) | [LLaDA](../topics/05-generative/notes/llada.md) 精读初版，掩码逆概率已验 |
 | Janus-Pro / 2025 | 为什么看图答题和按文字画图需要不同的图像表示？ | [原文](https://arxiv.org/abs/2501.17811v1) | [Janus-Pro](../topics/07-multimodal/notes/janus-pro.md) 精读初版，未运行模型实验 |
 
-本表最近维护：2026-12-24；各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。
+本表最近维护于 2027-01-01。各论文的来源核对日期见精读元数据。新增内容优先引用公开一手来源，不新增论文 PDF 镜像。按首次公开年份浏览[精读时间线](roadmaps/timeline.md)。

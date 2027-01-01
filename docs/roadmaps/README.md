@@ -27,10 +27,11 @@
 
 ## 按目标分流
 
-- [训练与视觉](training-and-vision.md)：训练机制、视觉架构。
+- [训练与视觉](training-and-vision.md)：通过 [Deep Compression](../../topics/02-training/notes/deep-compression.md) 和 [SqueezeNet](../../topics/02-training/notes/squeezenet.md) 对照压缩和结构设计，再用[初代 YOLO](../../topics/06-detection-segmentation/notes/yolo-v1.md) 检查框与类别的关系。
 - [序列与注意力](sequence-and-attention.md)：语言和多模态的基础组件。
-- [生成模型](generative-models.md)：概率生成目标与加噪机制。也可从 VAE 读到 [DRAW](../../topics/05-generative/notes/draw.md)，检查多步生成中信息如何写入画布。
-- 强化学习先读 [Playing Atari](../../topics/09-rl-robotics/notes/playing-atari.md)，检查奖励变换能否改变动作排序，接着读 [Nature DQN](../../topics/09-rl-robotics/notes/nature-dqn.md) 的目标快照对照，再从 [Dueling Networks](../../topics/09-rl-robotics/notes/dueling-networks.md) 的单状态估值实验入手。读 [TRPO](../../topics/09-rl-robotics/notes/trpo.md) 时检查旧策略的访问频率能否代表新策略。对照 [A3C](../../topics/09-rl-robotics/notes/a3c.md) 的两种末端条件，手算多步优势的符号。最后读 [Policy Distillation](../../topics/10-transfer/notes/policy-distillation.md)，比较估计动作价值与模仿教师决策。机器人方向的后续资料见[专题阅读入口](../../topics/09-rl-robotics/README.md)。
+- [生成模型](generative-models.md)：对照 [DRAW](../../topics/05-generative/notes/draw.md) 的画布与 [PixelRNN](../../topics/05-generative/notes/pixelrnn.md) 的逐项采样。再从 [DCGAN](../../topics/05-generative/notes/dcgan.md) 读到[神经风格迁移](../../topics/05-generative/notes/neural-style.md)，比较卷积特征的不同用法。
+- 强化学习先读 [Playing Atari](../../topics/09-rl-robotics/notes/playing-atari.md)，检查奖励变换能否改变动作排序，接着读 [Nature DQN](../../topics/09-rl-robotics/notes/nature-dqn.md) 的目标快照对照，再从 [Dueling Networks](../../topics/09-rl-robotics/notes/dueling-networks.md) 的单状态估值实验入手。读 [TRPO](../../topics/09-rl-robotics/notes/trpo.md) 时检查旧策略的访问频率能否代表新策略。对照 [A3C](../../topics/09-rl-robotics/notes/a3c.md) 的两种末端条件，手算多步优势的符号。连续控制可读 [DDPG](../../topics/09-rl-robotics/notes/ddpg.md)，对照回放误差和动作斜率。机器人方向的后续资料见[专题阅读入口](../../topics/09-rl-robotics/README.md)。
+- 迁移学习从 [Policy Distillation](../../topics/10-transfer/notes/policy-distillation.md) 读到 [Actor-Mimic](../../topics/10-transfer/notes/actor-mimic.md)，检查学生在模仿教师动作后能否恢复教师特征。
 
 ## 怎样判断读懂了
 

@@ -8,6 +8,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 |---|---|---|
 | AlexNet | 卷积、非线性、正则化和计算资源怎样组成系统？ | [AlexNet](../../topics/03-vision/notes/alexnet.md) 与 [Dropout](../../topics/02-training/notes/dropout.md)；画出输入输出，区分结构与训练技巧 |
 | VGG / GoogLeNet | 小卷积堆叠与多分支分别权衡什么？ | [VGG](../../topics/03-vision/notes/vgg.md) 与 [GoogLeNet](../../topics/03-vision/notes/googlenet.md)；比较感受野、参数量和计算量 |
+| SqueezeNet | 小模型在哪些层仍需大量乘加？ | [精读](../../topics/02-training/notes/squeezenet.md) 与 [逐层计数](../../experiments/results/fire-budget.json)，手算 fire2 加入投影后开始节省参数的条件 |
 | ResNet | 加深后训练误差恶化，能否改变参数化？ | [精读](../../topics/03-vision/notes/resnet.md)；解释输入导数不是准确率 |
 | BN / LN | 统计对象和推理方式怎样不同？ | [BN](../../topics/02-training/notes/batch-normalization.md)、[LN](../../topics/02-training/notes/layer-normalization.md)；改变同批其他样本；用 bn_jacobian.py 检查统计量求导与冻结对照 |
 | 初始化与动量 | 走到最低点后为什么会离开？ | [精读](../../topics/02-training/notes/initialization-momentum.md)，手算经典动量与 NAG 的第二步，标明求梯度的位置 |
@@ -32,7 +33,7 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 | 任务 | 阅读顺序 | 自查问题 |
 |---|---|---|
 | 分类骨干 | [ResNet](../../topics/03-vision/notes/resnet.md) → [DenseNet](../../topics/03-vision/notes/densenet.md)，再读 [MobileNet v1](../../topics/03-vision/notes/mobilenet-v1.md) | 相加或拼接之后还能否单独读取旧通道？逐通道滤波之后哪一步交换通道信息？ |
-| 检测 | [R-CNN](../../topics/06-detection-segmentation/notes/r-cnn.md) → [Faster R-CNN](../../topics/06-detection-segmentation/notes/faster-rcnn.md) → [SSD](../../topics/06-detection-segmentation/notes/ssd.md)（检测头对照）→ [FPN](../../topics/06-detection-segmentation/notes/fpn.md)（多尺度特征） | 分别指出候选框、类别预测和尺度分配发生的位置。 |
+| 检测 | [R-CNN](../../topics/06-detection-segmentation/notes/r-cnn.md) → [Faster R-CNN](../../topics/06-detection-segmentation/notes/faster-rcnn.md) → [初代 YOLO](../../topics/06-detection-segmentation/notes/yolo-v1.md) 与 [SSD](../../topics/06-detection-segmentation/notes/ssd.md)（按格与按框分类对照）→ [FPN](../../topics/06-detection-segmentation/notes/fpn.md)（多尺度特征） | 分别指出候选框、类别预测和尺度分配发生的位置。 |
 | 像素分割 | [FCN](../../topics/06-detection-segmentation/notes/fcn.md) → [DeepLab](../../topics/06-detection-segmentation/notes/deeplab-v2.md)（采样间距）→ [U-Net](../../topics/06-detection-segmentation/notes/u-net.md)，再与 FPN 图 3 对读 | 编码特征为什么要裁剪？哪一级输出像素类别，哪几级提供区域特征？ |
 
 ## 视图、窗口与遮挡
@@ -48,6 +49,8 @@ AlexNet → VGG / GoogLeNet（并列设计路线）→ ResNet → ViT（架构�
 ## 从训练分类器到训练小模型
 
 读完 Dropout 后读 [知识蒸馏](../../topics/10-transfer/notes/knowledge-distillation.md)。固定首选类别并交换其他两个类别的教师分数，比较用硬标签和软目标训练时学生收到的梯度。
+
+再读 [Deep Compression](../../topics/02-training/notes/deep-compression.md)，分开计算存活连接、码本与索引占用，手算三条连接的梯度怎样合并到一个共享参数。
 
 ## 用支持集识别新类别
 

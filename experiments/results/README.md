@@ -157,3 +157,19 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [RL-NTM 实测](rlntm-gradient.json)记录每条路径的动作、位置、奖励、四组梯度及其精确均值和方差。[输入与推导](../../topics/08-memory/notes/rl-ntm.md)
 
 [DRAW 窗口实测](draw-window.json)记录归一化高斯权重、写回矩阵和两张图在窗口移动前后的读数。分数以字符串保存。[输入与推导](../../topics/05-generative/notes/draw.md)
+
+[Actor-Mimic 实测](actor-mimic.json)记录训练和测试点、两组冻结特征的线性读出权重、预测与误差。[输入与推导](../../topics/10-transfer/notes/actor-mimic.md)
+
+[共享权重实测](shared-centroids.json)记录各连接的梯度贡献、中心差分、更新后的码本与损失。[输入与推导](../../topics/02-training/notes/deep-compression.md)
+
+[神经风格迁移实测](style-gram.json)记录两组各 24 种排列的通道内积、内容损失与风格损失。[推导与反例](../../topics/05-generative/notes/neural-style.md)
+
+[SqueezeNet 计数](fire-budget.json)记录未剪枝参数、卷积乘加次数与直接连接两支时的基线。[输入与边界](../../topics/02-training/notes/squeezenet.md)
+
+[初代 YOLO 计数](yolo-cell.json)记录同格共享和逐框独立时的全部首选类别组合及出现次数。[输入与边界](../../topics/06-detection-segmentation/notes/yolo-v1.md)
+
+[DDPG 实测](ddpg-slope.json)记录三组动作梯度、一步收益与加入一个回放点后的误差。[输入与推导](../../topics/09-rl-robotics/notes/ddpg.md)
+
+[PixelRNN 掩码实测](pixelrnn-masks.json)列出各输出依赖的输入序号、遗漏的历史连接、自身泄漏及 4,096 张图的分数之和。[手算与边界](../../topics/05-generative/notes/pixelrnn.md)
+
+[DCGAN 实测](dcgan-overlap.json)记录三组卷积核、输出尺寸、内部奇偶位置的响应与左上角边界值。[输入与推导](../../topics/05-generative/notes/dcgan.md)

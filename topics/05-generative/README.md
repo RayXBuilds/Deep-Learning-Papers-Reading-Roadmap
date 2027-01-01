@@ -2,16 +2,19 @@
 
 [全部专题](../README.md) · [首页](../../README.md) · [年份索引](../../docs/roadmaps/timeline.md)
 
-VAE → DRAW，GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Flow Matching；艺术资料作为任务分支阅读。
+对照 DRAW 的画布与 PixelRNN 的逐项采样。从 GAN 读到 DCGAN、WGAN、EBGAN 和 StyleGAN。扩散分支从 DDPM 读到潜空间扩散与 Flow Matching，艺术分支从神经风格迁移读起。
 
 ## 中文精读与阅读顺序
 
 - [VAE：为什么重构项之外，还需要变分下界？](notes/vae.md)
 - [DRAW 的注意力窗口读到了什么，写回时又留下了什么？](notes/draw.md)
+- [PixelRNN 预测绿色时，为什么可以看红色，却不能看绿色？](notes/pixelrnn.md)
 - [VAE 输入跳跃：重构误差下降，生成分布一定更好吗？](notes/vae-input-skip.md)
 - [GAN 的判别器如何提供分布学习信号](notes/gan.md)
+- [DCGAN 怎样把噪声放大成图像，判别器又学到了什么？](notes/dcgan.md)
 - [WGAN：分布正在靠近，损失为何仍不变化？](notes/wgan.md)
 - [EBGAN 的能量、间隔与样本多样性](notes/ebgan.md)
+- [神经风格迁移怎样保留笔触，又放开笔触的位置？](notes/neural-style.md)
 - [StyleGAN · 姿态与发丝为何能从不同入口控制？](notes/stylegan.md)
 - [DDPM：加噪过程如何变成训练信号？](notes/ddpm.md)
 - [Latent Diffusion：把扩散移到哪里，细节会在哪一步丢失？](notes/latent-diffusion.md)
@@ -27,7 +30,7 @@ VAE → DRAW，GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Fl
 以下按历史文件名列出全部资料，文件字节保持不变。文件名可能缩写，不能据此推定版本或精读状态；同主题新笔记在上方，逐篇书目校订仍需核对原文。
 
 - [A LEARNED REPRESENTATION FOR ARTISTIC STYLE](<papers/art/A%20LEARNED%20REPRESENTATION%20FOR%20ARTISTIC%20STYLE.pdf>)
-- [A Neural Algorithm of Artistic Style](<papers/art/A%20Neural%20Algorithm%20of%20Artistic%20Style.pdf>)
+- [A Neural Algorithm of Artistic Style](<papers/art/A%20Neural%20Algorithm%20of%20Artistic%20Style.pdf>) · [同题精读](notes/neural-style.md)
 - [Colorful Image Colorization](<papers/art/Colorful%20Image%20Colorization.pdf>)
 - [Controlling Perceptual Factors in Neural Style Transfer](<papers/art/Controlling%20Perceptual%20Factors%20in%20Neural%20Style%20Transfer.pdf>)
 - [Generative Visual Manipulation on the Natural Image Manifold](<papers/art/Generative%20Visual%20Manipulation%20on%20the%20Natural%20Image%20Manifold.pdf>)
@@ -40,11 +43,11 @@ VAE → DRAW，GAN → WGAN / EBGAN / StyleGAN；DDPM → 潜空间扩散 → Fl
 - [Conditional Image Generation with](<papers/generative-models/Conditional%20Image%20Generation%20with.pdf>)
 - [DRAW_ A Recurrent Neural Network For Image Generation](<papers/generative-models/DRAW_%20A%20Recurrent%20Neural%20Network%20For%20Image%20Generation.pdf>) · [同题精读](notes/draw.md)
 - [Generative Adversarial Nets](<papers/generative-models/Generative%20Adversarial%20Nets.pdf>) · [同题精读](notes/gan.md)
-- [Pixel Recurrent Neural Networks](<papers/generative-models/Pixel%20Recurrent%20Neural%20Networks.pdf>)
-- [Unsupervised representation learning with deep convolutional generative adversarial networks](<papers/generative-models/Unsupervised%20representation%20learning%20with%20deep%20convolutional%20generative%20adversarial%20networks.pdf>)
+- [Pixel Recurrent Neural Networks](<papers/generative-models/Pixel%20Recurrent%20Neural%20Networks.pdf>) · [同题精读](notes/pixelrnn.md)
+- [Unsupervised representation learning with deep convolutional generative adversarial networks](<papers/generative-models/Unsupervised%20representation%20learning%20with%20deep%20convolutional%20generative%20adversarial%20networks.pdf>) · [同题精读](notes/dcgan.md)
 
 ## 状态与下一步
 
-DRAW 已补读写窗口实验。下一步可对照 PixelRNN 逐像素生成与 DRAW 反复修改画布的区别。PixelRNN、DCGAN 和风格迁移等馆藏仍待精读。
+DRAW、PixelRNN 和 DCGAN 已分别验证高斯窗口、因果掩码与转置卷积。神经风格迁移已验证 Gram 矩阵的位置不变性。感知损失、前馈纹理网络和其他艺术资料仍待补读。
 
 [实验指南与实测边界](../../experiments/README.md) · [迁移对照](../../docs/archive/path-migration.md)

@@ -1,0 +1,124 @@
+{
+  "source_sha256": "508a63c509cba7bf9af7a212d9fa892ca2f7fb068ae173ca76aaf40670cb89f3",
+  "seed": null,
+  "layers": {
+    "conv1": {
+      "side": 111,
+      "weights": 14112,
+      "biases": 96,
+      "parameters": 14208,
+      "macs": 173873952
+    },
+    "fire2": {
+      "side": 55,
+      "weights": 11776,
+      "biases": 144,
+      "parameters": 11920,
+      "macs": 35622400
+    },
+    "fire3": {
+      "side": 55,
+      "weights": 12288,
+      "biases": 144,
+      "parameters": 12432,
+      "macs": 37171200
+    },
+    "fire4": {
+      "side": 55,
+      "weights": 45056,
+      "biases": 288,
+      "parameters": 45344,
+      "macs": 136294400
+    },
+    "fire5": {
+      "side": 27,
+      "weights": 49152,
+      "biases": 288,
+      "parameters": 49440,
+      "macs": 35831808
+    },
+    "fire6": {
+      "side": 27,
+      "weights": 104448,
+      "biases": 432,
+      "parameters": 104880,
+      "macs": 76142592
+    },
+    "fire7": {
+      "side": 27,
+      "weights": 110592,
+      "biases": 432,
+      "parameters": 111024,
+      "macs": 80621568
+    },
+    "fire8": {
+      "side": 27,
+      "weights": 188416,
+      "biases": 576,
+      "parameters": 188992,
+      "macs": 137355264
+    },
+    "fire9": {
+      "side": 13,
+      "weights": 196608,
+      "biases": 576,
+      "parameters": 197184,
+      "macs": 33226752
+    },
+    "conv10": {
+      "side": 13,
+      "weights": 512000,
+      "biases": 1000,
+      "parameters": 513000,
+      "macs": 86528000
+    }
+  },
+  "parameters": 1248424,
+  "fp32_bytes": 4993696,
+  "dense_conv_macs": 832667936,
+  "direct_branches": {
+    "side": 55,
+    "weights": 61440,
+    "biases": 128,
+    "parameters": 61568,
+    "macs": 185856000
+  },
+  "squeeze_sweep": {
+    "16": {
+      "side": 55,
+      "weights": 11776,
+      "biases": 144,
+      "parameters": 11920,
+      "macs": 35622400
+    },
+    "83": {
+      "side": 55,
+      "weights": 61088,
+      "biases": 211,
+      "parameters": 61299,
+      "macs": 184791200
+    },
+    "84": {
+      "side": 55,
+      "weights": 61824,
+      "biases": 212,
+      "parameters": 62036,
+      "macs": 187017600
+    },
+    "96": {
+      "side": 55,
+      "weights": 70656,
+      "biases": 224,
+      "parameters": 70880,
+      "macs": 213734400
+    }
+  },
+  "smaller_map": {
+    "side": 27,
+    "weights": 11776,
+    "biases": 144,
+    "parameters": 11920,
+    "macs": 8584704
+  },
+  "passed": true
+}
