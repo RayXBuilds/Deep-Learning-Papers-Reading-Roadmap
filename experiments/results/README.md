@@ -173,3 +173,5 @@ CI 的实际运行状态以 GitHub Checks 为准，本地通过不等于远程 C
 [PixelRNN 掩码实测](pixelrnn-masks.json)列出各输出依赖的输入序号、遗漏的历史连接、自身泄漏及 4,096 张图的分数之和。[手算与边界](../../topics/05-generative/notes/pixelrnn.md)
 
 [DCGAN 实测](dcgan-overlap.json)记录三组卷积核、输出尺寸、内部奇偶位置的响应与左上角边界值。[输入与推导](../../topics/05-generative/notes/dcgan.md)
+
+[NAF 实测](naf-box.json)记录峰心合法、越界无耦合、越界有耦合三组动作和估值。只检验固定二次型，未运行控制模拟器。[输入与推导](../../topics/09-rl-robotics/notes/naf.md)

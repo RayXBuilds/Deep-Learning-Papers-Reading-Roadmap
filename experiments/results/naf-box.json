@@ -1,0 +1,77 @@
+{
+  "source_sha256": "ea0d8c6e9e1611aec80d0518ce0a744c9ccb7d2862ba667e24b2bad86ce3fe34",
+  "seed": null,
+  "bounds_per_axis": [
+    -1,
+    1
+  ],
+  "step": 0.0625,
+  "V": 2,
+  "rows": [
+    {
+      "mu": [
+        0.5,
+        0
+      ],
+      "coupling": 1,
+      "peak_q": 2.0,
+      "clipped": [
+        0.5,
+        0
+      ],
+      "clipped_q": 2.0,
+      "grid_best": [
+        0.5,
+        0.0
+      ],
+      "grid_q": 2.0,
+      "maximizers": 1
+    },
+    {
+      "mu": [
+        1.5,
+        0
+      ],
+      "coupling": 0,
+      "peak_q": 2.0,
+      "clipped": [
+        1,
+        0
+      ],
+      "clipped_q": 1.875,
+      "grid_best": [
+        1.0,
+        0.0
+      ],
+      "grid_q": 1.875,
+      "maximizers": 1
+    },
+    {
+      "mu": [
+        1.5,
+        0
+      ],
+      "coupling": 1,
+      "peak_q": 2.0,
+      "clipped": [
+        1,
+        0
+      ],
+      "clipped_q": 1.875,
+      "grid_best": [
+        1.0,
+        0.25
+      ],
+      "grid_q": 1.9375,
+      "maximizers": 1
+    }
+  ],
+  "checks": {
+    "unique": true,
+    "feasible": true,
+    "diagonal": true,
+    "coupled": true,
+    "clipping_loss": true
+  },
+  "passed": true
+}

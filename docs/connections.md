@@ -171,6 +171,8 @@ Flow Matching 与 WGAN 的教学对照还需区分距离评价和模型表达能
 
 [Nature DQN](../topics/09-rl-robotics/notes/nature-dqn.md) 与 [DDPG](../topics/09-rl-robotics/notes/ddpg.md) 共享回放和目标网络。DDPG 用目标策略给出连续动作，在线策略更新还要读取当前价值网络对动作的导数。可将这条梯度路径与 A3C 的对数概率梯度对照。
 
+[NAF](../topics/09-rl-robotics/notes/naf.md) 提供另一种连续动作选择方法。与 DDPG 对照，NAF 把最优动作设为二次型的峰心，直接用回放误差训练这个位置。与 Dueling 的均值聚合对照，NAF 把优势峰值固定为零。只有峰心可行时，价值分支才等于合法动作的最高估值。
+
 ## 学生从教师得到什么信息
 
 [Network Morphism](../topics/02-training/notes/network-morphism.md) 延续 [Net2Net](../topics/02-training/notes/net2net.md) 加深网络时如何继承原函数的问题。对 tanh，重复激活会改变数值。先将原矩阵分解为两个因子，再将中间激活初始化为恒等映射，就能保留原输出。中间激活发生变化后，因子的尺度也会影响预测。

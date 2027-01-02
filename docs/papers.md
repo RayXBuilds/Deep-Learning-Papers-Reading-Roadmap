@@ -30,6 +30,7 @@
 | Playing Atari / 2013，NIPS Deep Learning Workshop | 奖励裁剪何时改变最优动作？ | [原文](https://arxiv.org/abs/1312.5602) | [精读](../topics/09-rl-robotics/notes/playing-atari.md)，期望回报排序已验证 |
 | TRPO / 2015，ICML | 平均 KL 很小时，回报为何仍可能下降？ | [会议原文](https://proceedings.mlr.press/v37/schulman15.pdf) | [精读](../topics/09-rl-robotics/notes/trpo.md)，访问分布改变的反例已验证 |
 | DDPG / 2015，ICLR 2016 | 回放误差为零能保证动作更新正确吗？ | [原文](https://arxiv.org/abs/1509.02971) | [精读初版](../topics/09-rl-robotics/notes/ddpg.md)，动作斜率反例已验证，未训练控制器 |
+| NAF / 2016，ICML 2016 | 连续动作的峰心越界时，逐维截断能否取到最大值？ | [会议版](https://proceedings.mlr.press/v48/gu16.html) · [预印本](https://arxiv.org/abs/1603.00748) | [精读初版](../topics/09-rl-robotics/notes/naf.md)，已验证二维限幅反例，未复现模型加速 |
 | A3C / 2016，ICML | 收集满一段轨迹时，末端价值能清零吗？ | [会议原文](https://proceedings.mlr.press/v48/mniha16.pdf) | [精读](../topics/09-rl-robotics/notes/a3c.md)，多步目标与局部梯度已验证 |
 | Dueling Networks / 2015，ICML 2016 | 单个动作的监督如何改变其他估值？ | [会议原文](https://proceedings.mlr.press/v48/wangf16.pdf) | [精读](../topics/09-rl-robotics/notes/dueling-networks.md)，跨动作更新与反例已验证 |
 | DLT / 2013，NIPS | 学习还原图像怎样帮助跟踪？ | [会议原文](https://proceedings.neurips.cc/paper_files/paper/2013/file/dc6a6489640ca02b0d42dabeb8e46bb7-Paper.pdf) | [精读](../topics/11-tracking/notes/dlt.md)，线性去噪对照已验证 |

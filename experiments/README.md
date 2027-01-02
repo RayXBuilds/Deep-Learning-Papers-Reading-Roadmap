@@ -345,3 +345,7 @@ python3 experiments/ebgan_energy.py --output /tmp/ebgan-energy.json
 ## DCGAN 转置卷积的覆盖与响应
 
 运行 `python3 experiments/dcgan_overlap.py`，固定全 1 输入，比较两种核宽以及权重总和相同的两组卷积核。[手算与验收](../topics/05-generative/notes/dcgan.md) · [实测](results/dcgan-overlap.json)
+
+## NAF 的连续动作与关节限幅
+
+运行 `python3 experiments/naf_box.py`，用每组 1089 个二维动作对照逐维截断与解析解，检查越界和交叉项各自的作用。[推导与验收](../topics/09-rl-robotics/notes/naf.md) · [实测](results/naf-box.json)
